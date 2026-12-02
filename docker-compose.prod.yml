@@ -9,8 +9,7 @@ services:
       MYSQL_PASSWORD: ${WORDPRESS_DB_PASSWORD:-wppassword}
     volumes:
       - db_data:/var/lib/mysql
-      # Optional: place database.sql inside ./db-init/ on first boot
-      # - ./db-init:/docker-entrypoint-initdb.d:ro
+      - ./db-init:/docker-entrypoint-initdb.d:ro
 
   wordpress:
     depends_on:
