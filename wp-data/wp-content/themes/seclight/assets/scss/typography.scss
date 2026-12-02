@@ -1,0 +1,331 @@
+html {
+    box-sizing: border-box;
+}
+a {
+  @include transition(all 300ms linear 0ms);
+  color: #e73d8e;
+}
+a, a:hover, a:focus, a:before, a:after {
+  outline: none;
+  text-decoration: none;
+}
+a:hover, a:focus {
+  color: $link_color_active;
+}
+
+p {
+  margin-bottom: 15px;
+}
+body {
+  background-color: #fff;
+  font-size: 16px;
+  line-height: 1.875;
+  color: #3a505f;
+  font-weight: normal;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  letter-spacing: 0;
+  &.body-default-font {
+    @include font-family-default($body_default_font);
+  }
+  &.ovhidden {
+    overflow: hidden;
+  }
+}
+.site {
+  position: relative;
+}
+.fac-normal {
+  font-weight: 400;
+}
+
+// Headings
+//--------------------------------------------------
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: #291a55;
+  clear: both;
+  line-height: 1.25;
+  margin: 0 0 15px;
+  font-weight: 700;
+}
+.heading-default-font {
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    @include font-family-heading($heading_default_font);
+  }
+}
+h1, .h1 {
+  font-size: 48px;
+}
+
+h2, .h2 {
+  font-size: 36px;
+}
+
+h3, .h3 {
+  font-size: 30px;
+}
+
+h4, .h4 {
+  font-size: 24px;
+}
+
+h5, .h5 {
+  font-size: 18px;
+}
+
+h6, .h6 {
+  font-size: 16px;
+}
+
+img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+label {
+  margin-bottom: 0;
+}
+
+// Unit Test
+//--------------------------------------------------
+table {
+  border-bottom: 1px solid #e7e7e7;
+  border-left: 1px solid #e7e7e7;
+  border-collapse: collapse;
+  border-spacing: 0;
+  line-height: 2;
+  margin: 0 0 32px;
+  width: 100%;
+  @include border-radius(0);
+  th {
+    color: $color_dark;
+  }
+}
+caption, td {
+  font-weight: normal;
+  text-align: left;
+}
+.table > tbody > tr > td, 
+.table > tbody > tr > th, 
+.table > tfoot > tr > td, 
+.table > tfoot > tr > th, 
+.table > thead > tr > td, 
+.table > thead > tr > th {
+  padding: 13px 8px;
+}
+th {
+  font-weight: 600;
+  border-top: 1px solid #e7e7e7;
+  padding: 9px 13px;
+  border-right: 1px solid #e7e7e7;
+}
+td {
+  border-top: 1px solid #e7e7e7;
+  padding: 9px 13px;
+  border-right: 1px solid #e7e7e7;
+}
+/*--- Definition Lists ---*/
+dl {
+    margin: 0 0 0 25px;
+}
+dl dt {
+    font-weight: normal;
+    line-height: 26px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #000;
+}
+dl dd {
+    line-height: normal;
+    margin-bottom: 20px;
+    a {
+      color: #000;
+      &:hover {
+        color: $primary_color;
+      }
+    }
+}
+code, kbd {
+    background-color: transparent;
+    border-radius: 4px;
+    color: inherit;
+    font-size: 100%;
+    padding: 2px 4px;
+    -webkit-box-shadow: none;
+       -moz-box-shadow: none;
+         -o-box-shadow: none;
+            box-shadow: none;
+}
+ins {
+    color: #fff;
+    border: none;
+    padding: 2px;
+    text-decoration: none;
+    background-color: $primary_color;
+}
+pre {
+    background: #f5f5f5;
+    color: #666;
+    font-size: 14px;
+    margin: 20px 0;
+    overflow: auto;
+    padding: 20px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+ol {
+  list-style: outside none decimal;
+}
+ul {
+  padding: 0;
+  margin: 0 0 15px;
+  li {
+    list-style-position: inside;
+  }
+}
+blockquote {
+  background-color: #f9f9f9;
+  padding: 24px 57px 24px 37px;
+  font-size: 19px;
+  line-height: 30px;
+  color: #291a55;
+  font-weight: 500;
+  position: relative;
+  margin-top: 40px;
+  margin-bottom: 34px;
+  &:before {
+    content: '';
+    width: 5px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    @include background-horizontal($gradient_color_from2, $gradient_color_to2);
+  }
+  @media #{$max-sm} {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  cite {
+    display: block;
+    color: #3090e4;
+    font-size: 15px;
+    font-style: normal;
+    margin-top: 10px;
+  }
+}
+.dlab-divider {
+  height: 1px;
+  width: 100%;
+  margin: 30px 0;
+  background-color: #d3d3d3;
+}
+
+dl + h2 + ul {
+  padding-left: 35px;
+  ul {
+    padding-left: 35px;
+    li {
+      list-style: outside;
+    }
+  }
+}
+.post-password-form {
+  label {
+    display: block;
+    max-width: 60%;
+  }
+  input {
+    margin: 10px 0;
+  }
+}
+@media #{$max-sm} {
+  .post-password-form label {
+    max-width: 60%;
+  }
+}
+#tslOverlay {
+  background-color: transparent !important;
+}
+@font-face {
+  font-family: 'Gilroy Light';
+  src: url('../fonts/main/gilroy-light-webfont.woff2') format('woff2'),
+       url('../fonts/main/gilroy-light-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy Regular';
+  src: url('../fonts/main/gilroy-regular-webfont.woff2') format('woff2'),
+       url('../fonts/main/gilroy-regular-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy Medium';
+  src: url('../fonts/main/gilroy-medium-webfont.woff2') format('woff2'),
+       url('../fonts/main/gilroy-medium-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy SemiBold';
+  src: url('../fonts/main/gilroy-semibold-webfont.woff2') format('woff2'),
+       url('../fonts/main/gilroy-semibold-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy Bold';
+  src: url('../fonts/main/gilroy-bold-webfont.woff2') format('woff2'),
+       url('../fonts/main/gilroy-bold-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+.ft-gilroy-l {
+  font-family: 'Gilroy Light';
+  b {
+    font-family: 'Gilroy Bold';
+  }
+}
+.ft-gilroy {
+  font-family: 'Gilroy Bold';
+}
+.wp-image-space {
+  margin-bottom: 23px;
+  padding-top: 53px;
+}
+.fac.icon-fal {
+  font-weight: 300;
+}
+.fac.icon-far {
+  font-weight: 400;
+}
+.fac.icon-fab {
+  font-family: "Font Awesome 5 Brands";
+}
+.ct-text-outline {
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: rgba(#fff, 0.05);
+  -ms-text-stroke-color: rgba(#fff, 0.05);
+  -o-text-stroke-color: rgba(#fff, 0.05);
+  color: transparent;
+  font-size: 220px;
+  line-height: 0.536;
+  font-weight: 800;
+}
+.wp-block-button {
+  margin-bottom: 20px;
+}
+.wp-block-gallery .blocks-gallery-item {
+  float: left;
+}
+.entry-body .entry-content .wp-block-cover-text {
+  color: rgba(255,255,255,0.87);
+}

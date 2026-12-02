@@ -1,0 +1,83 @@
+// Page Title
+//--------------------------------------------------
+#pagetitle {
+  padding: 284px 0 106px;
+  background-color: #291a55;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  background-attachment: fixed;
+  z-index: 1;
+  @media #{$max-lg} {
+    padding: 140px 0;
+  }
+  @media #{$max-md} {
+    padding: 110px 0;
+    background-attachment: inherit;
+  }
+  &:before {
+    background-color: transparent;
+  }
+  .container {
+    position: relative;
+    z-index: 99;
+    margin: auto;
+    .page-title-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      @media #{$max-sm} {
+        display: block;
+      }
+    }
+  }
+  .page-title-meta {
+    margin-right: 30px;
+    flex-grow: 1;
+    p {
+      margin-top: 10px;
+      margin-bottom: 0;
+      color: rgba(#fff, 0.87);
+    }
+  }
+  h1.page-title {
+  	font-size: 36px;
+    margin-bottom: 0;
+    color: #fff;
+    @media #{$max-md} {
+      font-size: 32px;
+    }
+  }
+  .ct-breadcrumb {
+    margin: 10px 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    li {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      margin-right: 19px;
+      &:before {
+        content: "\f105";
+        font-family: "Font Awesome 5 Pro";
+        font-weight: 900;
+        color: #fff;
+        margin: 0 19px 0 0;
+      }
+      a {
+        color: inherit;
+        &:hover {
+          color: $primary_color;
+        }
+      }
+      &:first-child:before {
+        display: none;
+      }
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+  }
+}

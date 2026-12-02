@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Frontend dependencies & build
+frontend/node_modules/
+frontend/dist/
+
+# WordPress cache, logs & temp
+wp-data/wp-content/litespeed/
+wp-data/wp-content/cache/
+wp-data/wp-content/logs/
+wp-data/wp-content/upgrade/
+wp-data/wp-content/upgrade-temp-backup/
+wp-data/wp-content/debug.log
+wp-data/.htaccess.bk
+*.log
+.env

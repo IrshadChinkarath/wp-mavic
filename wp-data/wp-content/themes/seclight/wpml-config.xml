@@ -1,0 +1,16 @@
+<wpml-config>
+    <admin-texts>
+        <key name="seclight_get_opt">
+            <key name="h_phone_label" />
+            <key name="h_phone_number" />
+            <key name="h_address" />
+            <key name="h_time" />
+            <key name="h_btn_text" />
+            <key name="h_btn_link" />
+            <key name="h_btn_link_custom" />
+            <key name="search_field_placeholder" />
+            <key name="content_404" />
+            <key name="btn_text_404_page" />
+        </key>
+    </admin-texts>
+</wpml-config>

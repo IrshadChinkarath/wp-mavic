@@ -1,0 +1,4515 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Seclight 1.0.0\n"
+"Report-Msgid-Bugs-To: Translator Name <translations@example.com>\n"
+"POT-Creation-Date: 2021-08-09 22:30+0700\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2016-12-23 16:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"X-Generator: Poedit 2.0.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: 404.php:20
+msgid "Oops! Sorry this page is not found."
+msgstr ""
+
+#: 404.php:24
+msgid "Back to home"
+msgstr ""
+
+#: 404.php:26
+msgid "Image 404"
+msgstr ""
+
+#: comments.php:32
+msgid "1 Comment"
+msgstr ""
+
+#: comments.php:34
+msgid "Comments"
+msgstr ""
+
+#: comments.php:55
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:64
+msgid "Leave a comment"
+msgstr ""
+
+#: comments.php:65
+msgid "Leave a comment to "
+msgstr ""
+
+#: comments.php:66
+msgid "Cancel comment"
+msgstr ""
+
+#: comments.php:67
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:74
+msgid "Name*"
+msgstr ""
+
+#: comments.php:79
+msgid "Email*"
+msgstr ""
+
+#: comments.php:83
+msgid "Website"
+msgstr ""
+
+#: comments.php:86
+msgid "Your Comment here..."
+msgstr ""
+
+#: functions.php:35
+msgid "Primary"
+msgstr ""
+
+#: functions.php:108
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:110 functions.php:121 functions.php:133 functions.php:146
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:119
+msgid "Page Sidebar"
+msgstr ""
+
+#: functions.php:131
+msgid "Shop Sidebar"
+msgstr ""
+
+#: functions.php:144 inc/theme-options.php:238
+msgid "Hidden Sidebar"
+msgstr ""
+
+#: functions.php:401
+msgctxt "Poppins font: on or off"
+msgid "on"
+msgstr ""
+
+#: functions.php:407
+msgctxt "Playfair Display font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/classes/class-breadcrumb.php:52
+msgid "Home"
+msgstr ""
+
+#: inc/classes/class-breadcrumb.php:57
+msgid "Not Found"
+msgstr ""
+
+#: inc/classes/class-breadcrumb.php:58
+msgid "Search Results"
+msgstr ""
+
+#: inc/classes/class-breadcrumb.php:329
+msgid "Tag:"
+msgstr ""
+
+#: inc/classes/class-breadcrumb.php:345
+msgid "Author:"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:334 inc/require-plugins.php:111
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:335 inc/require-plugins.php:112
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:337 inc/require-plugins.php:113
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:340 inc/require-plugins.php:114
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:343 inc/require-plugins.php:115
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:349 inc/require-plugins.php:116
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:355 inc/require-plugins.php:121
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:361
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:367 inc/require-plugins.php:118
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:373 inc/require-plugins.php:119
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:378 inc/require-plugins.php:123
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:383
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:388 inc/require-plugins.php:124
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:392 inc/require-plugins.php:125
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:393
+#: inc/libs/class-tgm-plugin-activation.php:920
+#: inc/libs/class-tgm-plugin-activation.php:2625
+#: inc/libs/class-tgm-plugin-activation.php:3670
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:394
+#: inc/libs/class-tgm-plugin-activation.php:3250 inc/require-plugins.php:126
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:395
+#: inc/libs/class-tgm-plugin-activation.php:3043
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:725
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:1026
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:1026
+#: inc/libs/class-tgm-plugin-activation.php:1029
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:1029
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:1213
+#: inc/libs/class-tgm-plugin-activation.php:3039
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2074
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2365
+msgid "Required"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2368
+msgid "Recommended"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2384
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2387
+msgid "External Source"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2390
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2407
+msgid "Not Installed"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2411
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2413
+msgid "Active"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2419
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2422
+msgid "Requires Update"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2425
+msgid "Update recommended"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2434
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2480
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2484
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2488
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2492
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2574
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2582
+msgid "Installed version:"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2590
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2602
+msgid "Available version:"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2625
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2638
+msgid "Plugin"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2639
+msgid "Source"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2640
+#: vc_elements/ct_row_overlay.php:12
+msgid "Type"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2644
+msgid "Version"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2645
+msgid "Status"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2694
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2705
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2775
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2808
+msgid "Install"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2814
+msgid "Update"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2817
+msgid "Activate"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2848
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2850
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2891
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2893
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:2999
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3025
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3249
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3589
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3592
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3598
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3601
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3603
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3606
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3609
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/libs/class-tgm-plugin-activation.php:3611
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:13
+msgid "Album"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:14
+msgid "arc"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:15
+msgid "back-2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:16
+msgid "bandaid"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:17
+msgid "car"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:18
+msgid "diamond"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:19
+msgid "door-lock"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:20
+msgid "eyedropper"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:21
+msgid "female"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:22
+msgid "gym"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:23
+msgid "hammer"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:24
+msgid "headphones"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:25
+msgid "helm"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:26
+msgid "hourglass"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:27
+msgid "leaf"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:28
+msgid "magic wand"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:29
+msgid "male"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:30
+msgid "map 2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:31
+msgid "next 2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:32
+msgid "paint bucket"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:33
+msgid "pendrive"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:34
+msgid "photo"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:35
+msgid "piggy"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:36
+msgid "plugin"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:37
+msgid "refresh 2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:38
+msgid "rocket"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:39
+msgid "settings"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:40
+msgid "shield"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:41
+msgid "smile"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:42
+msgid "usb"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:43
+msgid "vector"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:44
+msgid "wine"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:45
+msgid "cloud upload"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:46
+msgid "cash"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:47
+msgid "close"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:48
+msgid "bluetooth"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:49
+msgid "cloud download"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:50
+msgid "way"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:51
+msgid "close circle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:52
+msgid "id"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:53
+msgid "angle up"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:54
+msgid "wristwatch"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:55
+msgid "angle upcircle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:56
+msgid "world"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:57
+msgid "Angle Right"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:58
+msgid "volume"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:59
+msgid "angle right circle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:60
+msgid "Users"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:61
+msgid "angle left"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:62
+msgid "user female"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:63
+msgid "angle left circle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:64
+msgid "Up Arrow"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:65
+msgid "Angle Down"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:66
+msgid "switch"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:67
+msgid "angle down circle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:68
+msgid "scissors"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:69
+msgid "wallet"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:70
+msgid "safe"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:71
+msgid "volume2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:72
+msgid "volume1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:73
+msgid "voice mail"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:74
+msgid "video"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:75
+msgid "user"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:76
+msgid "upload"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:77
+msgid "unlock"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:78
+msgid "umbrella"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:79
+msgid "trash"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:80
+msgid "tools"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:81
+msgid "timer"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:82
+msgid "ticket"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:83
+msgid "target"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:84
+msgid "sun"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:85
+msgid "study"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:86
+msgid "stopwatch"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:87
+msgid "star"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:88
+msgid "speaker"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:89
+msgid "signal"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:90
+msgid "shuffle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:91
+msgid "shopbag"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:92
+msgid "share"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:93
+msgid "server"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:94
+msgid "search"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:95
+msgid "film"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:96
+msgid "science"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:97
+msgid "disk"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:98
+msgid "ribbon"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:99
+msgid "repeat"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:100
+msgid "refresh"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:101
+msgid "add user"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:102
+msgid "refresh cloud"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:103
+msgid "paperclip"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:104
+msgid "radio"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:105
+msgid "note2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:106
+msgid "print"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:107
+msgid "network"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:108
+msgid "prev"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:109
+msgid "mute"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:110
+msgid "power"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:111
+msgid "medal"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:112
+msgid "portfolio"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:113
+msgid "like2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:114
+msgid "plus"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:115
+msgid "play"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:116
+msgid "key"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:117
+msgid "plane"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:118
+msgid "joy"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:119
+msgid "photo gallery"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:120
+msgid "pin"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:121
+msgid "phone"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:122
+msgid "plug"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:123
+msgid "pen"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:124
+msgid "paper plane"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:125
+msgid "delete user"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:126
+msgid "paint"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:127
+msgid "top arrow"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:128
+msgid "right arrow"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:129
+msgid "bottom arrow"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:130
+msgid "left arrow"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:131
+msgid "notebook"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:132
+msgid "note"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:133
+msgid "next"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:134
+msgid "news paper"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:135
+msgid "musiclist"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:136
+msgid "music"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:137
+msgid "mouse"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:138
+msgid "more"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:139
+msgid "moon"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:140
+msgid "monitor"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:141
+msgid "micro"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:142
+msgid "menu"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:143
+msgid "map"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:144
+msgid "map marker"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:145
+msgid "mail"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:146
+msgid "mail open"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:147
+msgid "mail open file"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:148
+msgid "magnet"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:149
+msgid "loop"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:150
+msgid "look"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:151
+msgid "lock"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:152
+msgid "lintern"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:153
+msgid "link"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:154
+msgid "like"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:155
+msgid "light"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:156
+msgid "less"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:157
+msgid "keypad"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:158
+msgid "junk"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:159
+msgid "info"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:160
+msgid "home"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:161
+msgid "help2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:162
+msgid "help1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:163 inc/libs/pe7stroke.php:166
+msgid "graph3"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:164
+msgid "graph2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:165
+msgid "graph1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:167
+msgid "global"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:168
+msgid "gleam"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:169
+msgid "glasses"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:170
+msgid "gift"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:171
+msgid "folder"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:172
+msgid "flag"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:173
+msgid "filter"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:174
+msgid "file"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:175
+msgid "expand1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:176
+msgid "expand2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:177
+msgid "edit"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:178
+msgid "drop"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:179
+msgid "drawer"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:180
+msgid "download"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:181
+msgid "display2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:182
+msgid "display1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:183
+msgid "diskette"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:184
+msgid "date"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:185
+msgid "cup"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:186
+msgid "culture"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:187
+msgid "crop"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:188
+msgid "credit"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:189
+msgid "copy file"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:190
+msgid "config"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:191
+msgid "compass"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:192
+msgid "comment"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:193
+msgid "coffee"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:194
+msgid "cloud"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:195
+msgid "clock"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:196
+msgid "check"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:197
+msgid "chat"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:198
+msgid "cart"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:199
+msgid "Camera"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:200
+msgid "call"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:201
+msgid "calculator"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:202
+msgid "browser"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:203
+msgid "box2"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:204
+msgid "box1"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:205
+msgid "bookmarks"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:206
+msgid "bicycle"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:207
+msgid "bell"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:208
+msgid "battery"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:209
+msgid "ball"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:210
+msgid "back"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:211
+msgid "attention"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:212
+msgid "anchor"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:213
+msgid "albums"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:214
+msgid "alarm"
+msgstr ""
+
+#: inc/libs/pe7stroke.php:215
+msgid "airplay"
+msgstr ""
+
+#: inc/page-options.php:21 inc/theme-options.php:977 inc/theme-options.php:1014
+msgid "Default"
+msgstr ""
+
+#: inc/page-options.php:37
+msgid "Post Settings"
+msgstr ""
+
+#: inc/page-options.php:48
+msgid "Page Settings"
+msgstr ""
+
+#: inc/page-options.php:59 inc/page-options.php:435
+msgid "Audio"
+msgstr ""
+
+#: inc/page-options.php:70 inc/page-options.php:448
+#: vc_elements/ct_button.php:20 vc_elements/ct_client_carousel.php:27
+#: vc_elements/ct_download.php:31 vc_elements/ct_fancybox.php:402
+#: vc_elements/ct_icon.php:32 vc_elements/ct_portfolio_carousel.php:51
+#: vc_elements/ct_portfolio_details.php:30 vc_elements/ct_portfolio_grid.php:43
+#: vc_elements/ct_showcase.php:20 vc_elements/ct_single_image.php:21
+#: vc_elements/ct_team_carousel.php:105 vc_elements/ct_team_carousel.php:234
+#: vc_elements/ct_team_details.php:55 vc_elements/ct_team_grid.php:51
+#: vc_elements/ct_team_grid.php:103
+msgid "Link"
+msgstr ""
+
+#: inc/page-options.php:80 inc/page-options.php:466
+msgid "Quote"
+msgstr ""
+
+#: inc/page-options.php:90 inc/page-options.php:404
+msgid "Video"
+msgstr ""
+
+#: inc/page-options.php:101 inc/page-options.php:416
+msgid "Gallery"
+msgstr ""
+
+#: inc/page-options.php:113
+msgid "Case Study Settings"
+msgstr ""
+
+#: inc/page-options.php:123
+msgid "Service Settings"
+msgstr ""
+
+#: inc/page-options.php:137 inc/page-options.php:171 inc/page-options.php:204
+#: inc/theme-options.php:149
+msgid "General"
+msgstr ""
+
+#: inc/page-options.php:143 inc/page-options.php:177
+msgid "Excerpt"
+msgstr ""
+
+#: inc/page-options.php:154 inc/page-options.php:188 inc/page-options.php:337
+#: inc/theme-options.php:607
+msgid "Content Padding"
+msgstr ""
+
+#: inc/page-options.php:155 inc/page-options.php:189 inc/page-options.php:338
+msgid "Default: Theme Option."
+msgstr ""
+
+#: inc/page-options.php:210
+msgid "Custom Sidebar"
+msgstr ""
+
+#: inc/page-options.php:217 inc/page-options.php:355 inc/theme-options.php:634
+#: inc/theme-options.php:675 inc/theme-options.php:1234
+msgid "Sidebar Position"
+msgstr ""
+
+#: inc/page-options.php:219 inc/page-options.php:357 inc/theme-options.php:637
+#: inc/theme-options.php:678 inc/theme-options.php:1237
+msgid "Left"
+msgstr ""
+
+#: inc/page-options.php:220 inc/page-options.php:358 inc/theme-options.php:638
+#: inc/theme-options.php:679 inc/theme-options.php:1238
+msgid "Right"
+msgstr ""
+
+#: inc/page-options.php:221 inc/theme-options.php:639 inc/theme-options.php:680
+#: inc/theme-options.php:1239
+msgid "Disabled"
+msgstr ""
+
+#: inc/page-options.php:236 inc/theme-options.php:199
+msgid "Header"
+msgstr ""
+
+#: inc/page-options.php:237
+msgid "Header settings for the page."
+msgstr ""
+
+#: inc/page-options.php:243 inc/page-options.php:381 inc/theme-options.php:757
+msgid "Custom Layout"
+msgstr ""
+
+#: inc/page-options.php:250 inc/page-options.php:388 inc/theme-options.php:205
+#: vc_elements/ct_contact_form.php:24 vc_elements/ct_newsletter.php:46
+msgid "Layout"
+msgstr ""
+
+#: inc/page-options.php:251 inc/theme-options.php:206
+msgid "Select a layout for header."
+msgstr ""
+
+#: inc/page-options.php:266
+msgid "Custom Logo Dark"
+msgstr ""
+
+#: inc/page-options.php:274
+msgid "Custom Logo Light"
+msgstr ""
+
+#: inc/page-options.php:283 inc/theme-options.php:519
+msgid "Page Title"
+msgstr ""
+
+#: inc/page-options.php:289 inc/theme-options.php:525
+msgid "Displayed"
+msgstr ""
+
+#: inc/page-options.php:291
+msgid "Theme Option"
+msgstr ""
+
+#: inc/page-options.php:292 inc/theme-options.php:527 inc/theme-options.php:566
+msgid "Show"
+msgstr ""
+
+#: inc/page-options.php:293 inc/theme-options.php:528 inc/theme-options.php:567
+msgid "Hidden"
+msgstr ""
+
+#: inc/page-options.php:300 vc_elements/ct_accordion.php:24
+#: vc_elements/ct_contact_form.php:63 vc_elements/ct_contact_info.php:22
+#: vc_elements/ct_counter.php:23 vc_elements/ct_counter.php:26
+#: vc_elements/ct_counter.php:34 vc_elements/ct_download.php:22
+#: vc_elements/ct_fancybox.php:41 vc_elements/ct_fancybox.php:44
+#: vc_elements/ct_fancybox.php:52 vc_elements/ct_fancybox.php:60
+#: vc_elements/ct_fancybox.php:68 vc_elements/ct_fancybox.php:77
+#: vc_elements/ct_fancybox.php:91 vc_elements/ct_heading.php:27
+#: vc_elements/ct_heading.php:41 vc_elements/ct_heading.php:58
+#: vc_elements/ct_heading.php:70 vc_elements/ct_heading.php:89
+#: vc_elements/ct_heading.php:108 vc_elements/ct_heading.php:127
+#: vc_elements/ct_heading.php:142 vc_elements/ct_heading.php:150
+#: vc_elements/ct_heading.php:158 vc_elements/ct_heading.php:166
+#: vc_elements/ct_heading.php:176 vc_elements/ct_heading.php:185
+#: vc_elements/ct_heading.php:194 vc_elements/ct_heading.php:203
+#: vc_elements/ct_heading.php:213 vc_elements/ct_heading.php:222
+#: vc_elements/ct_heading.php:231 vc_elements/ct_heading.php:240
+#: vc_elements/ct_heading.php:254 vc_elements/ct_heading.php:270
+#: vc_elements/ct_heading.php:281 vc_elements/ct_heading.php:292
+#: vc_elements/ct_heading.php:309 vc_elements/ct_heading.php:323
+#: vc_elements/ct_heading.php:330 vc_elements/ct_heading.php:340
+#: vc_elements/ct_heading.php:358 vc_elements/ct_newsletter.php:55
+#: vc_elements/ct_portfolio_carousel.php:37
+#: vc_elements/ct_portfolio_grid.php:29 vc_elements/ct_pricing_grid.php:36
+#: vc_elements/ct_pricing_grid.php:138 vc_elements/ct_process.php:19
+#: vc_elements/ct_service_grid.php:34 vc_elements/ct_service_grid.php:208
+#: vc_elements/ct_services_carousel.php:44 vc_elements/ct_showcase.php:12
+#: vc_elements/ct_team_carousel.php:62 vc_elements/ct_team_carousel.php:152
+#: vc_elements/ct_team_carousel.php:199 vc_elements/ct_team_details.php:21
+#: vc_elements/ct_team_grid.php:37 vc_elements/ct_testimonial_carousel.php:42
+#: vc_elements/ct_testimonial_carousel.php:92
+#: vc_elements/ct_testimonial_carousel.php:138
+#: vc_elements/ct_widget_title.php:11 widgets/widget-newsletter.php:54
+msgid "Title"
+msgstr ""
+
+#: inc/page-options.php:301
+msgid ""
+"Use custom title for this page. The default title will be used on document "
+"title."
+msgstr ""
+
+#: inc/page-options.php:307 inc/theme-options.php:535
+msgid "Background"
+msgstr ""
+
+#: inc/page-options.php:308 inc/theme-options.php:536
+msgid "Page title background."
+msgstr ""
+
+#: inc/page-options.php:317 inc/theme-options.php:581 inc/theme-options.php:781
+#: vc_elements/ct_accordion.php:30 vc_elements/ct_contact_info.php:49
+#: vc_elements/ct_list_icon.php:22 vc_elements/ct_portfolio_carousel.php:29
+#: vc_elements/ct_portfolio_details.php:24 vc_elements/ct_portfolio_grid.php:21
+#: vc_elements/ct_service_grid.php:40 vc_elements/ct_service_grid.php:214
+#: vc_elements/ct_services_carousel.php:50 vc_elements/ct_team_carousel.php:40
+#: vc_elements/ct_team_carousel.php:130 vc_elements/ct_team_carousel.php:177
+#: vc_elements/ct_team_grid.php:21 vc_elements/ct_testimonial_carousel.php:54
+#: vc_elements/ct_testimonial_carousel.php:98
+#: vc_elements/ct_testimonial_carousel.php:149 vc_elements/ct_text_block.php:11
+msgid "Content"
+msgstr ""
+
+#: inc/page-options.php:318
+msgid "Settings for content area."
+msgstr ""
+
+#: inc/page-options.php:324
+msgid "Background Color"
+msgstr ""
+
+#: inc/page-options.php:325 inc/theme-options.php:588
+msgid "Content background color."
+msgstr ""
+
+#: inc/page-options.php:348
+msgid "Show Sidebar"
+msgstr ""
+
+#: inc/page-options.php:367
+msgid "Body Custom Class"
+msgstr ""
+
+#: inc/page-options.php:374 inc/theme-options.php:751
+msgid "Footer"
+msgstr ""
+
+#: inc/page-options.php:375
+msgid "Settings for footer area."
+msgstr ""
+
+#: inc/page-options.php:389 inc/theme-options.php:758
+#, php-format
+msgid ""
+"To use this Option please %sClick Here%s to add your custom footer layout "
+"first."
+msgstr ""
+
+#: inc/page-options.php:409
+msgid "Video URL"
+msgstr ""
+
+#: inc/page-options.php:410
+msgid "YouTube or Vimeo video URL"
+msgstr ""
+
+#: inc/page-options.php:421
+msgid "Lightbox?"
+msgstr ""
+
+#: inc/page-options.php:422
+msgid "Enable lightbox for gallery images."
+msgstr ""
+
+#: inc/page-options.php:428
+msgid "Gallery Images "
+msgstr ""
+
+#: inc/page-options.php:429
+msgid "Upload images or add from media library."
+msgstr ""
+
+#: inc/page-options.php:440
+msgid "SoundCloud URL"
+msgstr ""
+
+#: inc/page-options.php:453
+msgid "URL"
+msgstr ""
+
+#: inc/page-options.php:461
+msgid "Quote Settings"
+msgstr ""
+
+#: inc/require-plugins.php:31
+msgid "1 Redux Framework"
+msgstr ""
+
+#: inc/require-plugins.php:37
+msgid "CTCore"
+msgstr ""
+
+#: inc/require-plugins.php:44
+msgid "CTImport"
+msgstr ""
+
+#: inc/require-plugins.php:51
+msgid "WPBakery Page Builder"
+msgstr ""
+
+#: inc/require-plugins.php:58
+msgid "Revolution Slider"
+msgstr ""
+
+#: inc/require-plugins.php:65 vc_elements/ct_contact_form.php:18
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/require-plugins.php:71
+msgid "Newsletter"
+msgstr ""
+
+#: inc/require-plugins.php:77
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/require-plugins.php:83
+msgid "WooCommerce Quick View"
+msgstr ""
+
+#: inc/require-plugins.php:89
+msgid "WooCommerce Wishlist"
+msgstr ""
+
+#: inc/require-plugins.php:117
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"installed."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins installed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/require-plugins.php:120
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugin. Contact the administrator of this site for help on getting the "
+"plugin activated."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins activated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/require-plugins.php:122
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"updated."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %s plugins. "
+"Contact the administrator of this site for help on getting the plugins "
+"updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/require-plugins.php:127
+#, php-format
+msgid "All plugins installed and activated successfully. %s"
+msgstr ""
+
+#: inc/template-functions.php:181
+msgid "Blog"
+msgstr ""
+
+#: inc/template-functions.php:190
+msgid "Error 404"
+msgstr ""
+
+#: inc/template-functions.php:192
+msgid "Search results"
+msgstr ""
+
+#: inc/template-functions.php:207
+msgid "Our Shop"
+msgstr ""
+
+#: inc/template-functions.php:257
+msgid "Post password required."
+msgstr ""
+
+#: inc/template-functions.php:390 inc/template-functions.php:391
+msgid "Footers"
+msgstr ""
+
+#: inc/template-functions.php:411 inc/template-functions.php:420
+msgid "Settings"
+msgstr ""
+
+#: inc/template-functions.php:435
+msgid "Portfolio Category"
+msgstr ""
+
+#: inc/template-functions.php:436
+msgid "Portfolio Categories"
+msgstr ""
+
+#: inc/template-functions.php:449
+msgid "Case Study Category"
+msgstr ""
+
+#: inc/template-functions.php:450
+msgid "Case Study Categories"
+msgstr ""
+
+#: inc/template-functions.php:536 vc_elements/ct_blog_grid.php:181
+#: vc_elements/ct_portfolio_grid.php:68 vc_elements/ct_pricing_grid.php:217
+#: vc_elements/ct_process.php:46 vc_elements/ct_service_grid.php:256
+#: vc_elements/ct_team_grid.php:121
+msgid "Columns XS"
+msgstr ""
+
+#: inc/template-functions.php:545 vc_elements/ct_blog_grid.php:196
+#: vc_elements/ct_portfolio_grid.php:77 vc_elements/ct_pricing_grid.php:226
+#: vc_elements/ct_process.php:54 vc_elements/ct_service_grid.php:265
+#: vc_elements/ct_team_grid.php:130
+msgid "Columns SM"
+msgstr ""
+
+#: inc/template-functions.php:554 vc_elements/ct_blog_grid.php:211
+#: vc_elements/ct_portfolio_grid.php:86 vc_elements/ct_pricing_grid.php:235
+#: vc_elements/ct_process.php:62 vc_elements/ct_service_grid.php:274
+#: vc_elements/ct_team_grid.php:139
+msgid "Columns MD"
+msgstr ""
+
+#: inc/template-functions.php:563 vc_elements/ct_blog_grid.php:226
+#: vc_elements/ct_portfolio_grid.php:95 vc_elements/ct_pricing_grid.php:244
+#: vc_elements/ct_process.php:70 vc_elements/ct_service_grid.php:283
+#: vc_elements/ct_team_grid.php:148
+msgid "Columns LG"
+msgstr ""
+
+#: inc/template-functions.php:572 vc_elements/ct_blog_grid.php:241
+#: vc_elements/ct_portfolio_grid.php:104 vc_elements/ct_pricing_grid.php:253
+#: vc_elements/ct_process.php:78 vc_elements/ct_service_grid.php:292
+#: vc_elements/ct_team_grid.php:157
+msgid "Columns XL"
+msgstr ""
+
+#: inc/template-functions.php:581
+msgid "Margin Items LG"
+msgstr ""
+
+#: inc/template-functions.php:590
+msgid "Margin Items MD"
+msgstr ""
+
+#: inc/template-functions.php:599
+msgid "Loop Items"
+msgstr ""
+
+#: inc/template-functions.php:609
+msgid "Autoplay"
+msgstr ""
+
+#: inc/template-functions.php:619
+msgid "Autoplay Timeout"
+msgstr ""
+
+#: inc/template-functions.php:631
+msgid "Smart Speed"
+msgstr ""
+
+#: inc/template-functions.php:643
+msgid "Center"
+msgstr ""
+
+#: inc/template-functions.php:653
+msgid "Stage Padding XXL"
+msgstr ""
+
+#: inc/template-functions.php:665
+msgid "Stage Padding XL"
+msgstr ""
+
+#: inc/template-functions.php:677
+msgid "Stage Padding LG"
+msgstr ""
+
+#: inc/template-functions.php:689
+msgid "Show Arrows"
+msgstr ""
+
+#: inc/template-functions.php:699
+msgid "Show Bullets"
+msgstr ""
+
+#: inc/template-tags.php:366
+msgid "Edit"
+msgstr ""
+
+#: inc/template-tags.php:443 inc/theme-options.php:324
+#: inc/theme-options.php:738
+msgid "Navigation"
+msgstr ""
+
+#: inc/template-tags.php:463 inc/template-tags.php:484
+#: vc_templates/ct_blog_carousel--layout2.php:50
+#: vc_templates/ct_blog_carousel.php:50 vc_templates/ct_blog_grid.php:131
+msgid "By"
+msgstr ""
+
+#: inc/template-tags.php:500
+msgid "Tags:"
+msgstr ""
+
+#: inc/template-tags.php:515
+msgid "Share:"
+msgstr ""
+
+#: inc/template-tags.php:516 inc/template-tags.php:763
+#: widgets/widget-social.php:68 woocommerce/wc-function-hooks.php:199
+msgid "Facebook"
+msgstr ""
+
+#: inc/template-tags.php:517 inc/template-tags.php:769
+#: widgets/widget-social.php:80 woocommerce/wc-function-hooks.php:200
+msgid "Twitter"
+msgstr ""
+
+#: inc/template-tags.php:518 woocommerce/wc-function-hooks.php:201
+msgid "Google Plus"
+msgstr ""
+
+#: inc/template-tags.php:519 inc/template-tags.php:817
+#: widgets/widget-social.php:108 woocommerce/wc-function-hooks.php:202
+msgid "Pinterest"
+msgstr ""
+
+#: inc/template-tags.php:582
+msgid "Related News"
+msgstr ""
+
+#: inc/template-tags.php:632 inc/template-tags.php:651
+msgid "Search Keywords"
+msgstr ""
+
+#: inc/template-tags.php:655
+msgid "Press ESC key to close search"
+msgstr ""
+
+#: inc/template-tags.php:760 vc_elements/ct_team_carousel.php:213
+#: widgets/widget-social.php:17
+msgid "Social"
+msgstr ""
+
+#: inc/template-tags.php:775 widgets/widget-social.php:100
+msgid "Linkedin"
+msgstr ""
+
+#: inc/template-tags.php:781 widgets/widget-social.php:88
+msgid "Skype"
+msgstr ""
+
+#: inc/template-tags.php:787
+msgid "Google"
+msgstr ""
+
+#: inc/template-tags.php:793
+msgid "Youtube"
+msgstr ""
+
+#: inc/template-tags.php:799 widgets/widget-social.php:104
+msgid "Vimeo"
+msgstr ""
+
+#: inc/template-tags.php:805
+msgid "Tumblr"
+msgstr ""
+
+#: inc/template-tags.php:811 widgets/widget-social.php:72
+msgid "Rss"
+msgstr ""
+
+#: inc/template-tags.php:823 widgets/widget-social.php:112
+msgid "Instagram"
+msgstr ""
+
+#: inc/template-tags.php:829
+msgid "Yelp"
+msgstr ""
+
+#: inc/template-tags.php:951 inc/template-tags.php:952
+msgid "Previous Post"
+msgstr ""
+
+#: inc/template-tags.php:959 inc/template-tags.php:960
+msgid "Newer Post"
+msgstr ""
+
+#: inc/theme-options.php:13 vc_elements/ct_newsletter.php:11
+msgid "Default Form"
+msgstr ""
+
+#: inc/theme-options.php:21 vc_elements/ct_newsletter.php:19
+#, php-format
+msgid "Form %s"
+msgstr ""
+
+#: inc/theme-options.php:44 inc/theme-options.php:45
+msgid "Theme Options"
+msgstr ""
+
+#: inc/theme-options.php:155
+msgid "Enable Page Loading"
+msgstr ""
+
+#: inc/theme-options.php:156
+msgid "Enable page loading effect when you load site."
+msgstr ""
+
+#: inc/theme-options.php:162
+msgid "Loading Style"
+msgstr ""
+
+#: inc/theme-options.php:164
+msgid "Style 1"
+msgstr ""
+
+#: inc/theme-options.php:165
+msgid "Style 2"
+msgstr ""
+
+#: inc/theme-options.php:166
+msgid "Style 3"
+msgstr ""
+
+#: inc/theme-options.php:167
+msgid "Style 4"
+msgstr ""
+
+#: inc/theme-options.php:168
+msgid "Style 5"
+msgstr ""
+
+#: inc/theme-options.php:169
+msgid "Style 6"
+msgstr ""
+
+#: inc/theme-options.php:170
+msgid "Style 7"
+msgstr ""
+
+#: inc/theme-options.php:171
+msgid "Style 8"
+msgstr ""
+
+#: inc/theme-options.php:172
+msgid "Style 9"
+msgstr ""
+
+#: inc/theme-options.php:181
+msgid "Dev Mode (not recommended)"
+msgstr ""
+
+#: inc/theme-options.php:188
+msgid "Favicon"
+msgstr ""
+
+#: inc/theme-options.php:218
+msgid "Search Popup"
+msgstr ""
+
+#: inc/theme-options.php:224
+msgid "Search Background Color Overlay"
+msgstr ""
+
+#: inc/theme-options.php:232
+msgid "Cart Shop"
+msgstr ""
+
+#: inc/theme-options.php:240
+msgid "Apply header layout 4."
+msgstr ""
+
+#: inc/theme-options.php:245
+msgid "Sticky Header"
+msgstr ""
+
+#: inc/theme-options.php:246
+msgid "Header will be sticked when applicable."
+msgstr ""
+
+#: inc/theme-options.php:252
+msgid "Top Bar Background Color"
+msgstr ""
+
+#: inc/theme-options.php:253
+msgid "Page title background color."
+msgstr ""
+
+#: inc/theme-options.php:266
+msgid "Phone Label"
+msgstr ""
+
+#: inc/theme-options.php:272 vc_elements/ct_team_details.php:86
+msgid "Phone Number"
+msgstr ""
+
+#: inc/theme-options.php:278 vc_elements/ct_googlemap.php:18
+#: vc_elements/ct_team_details.php:93
+msgid "Address"
+msgstr ""
+
+#: inc/theme-options.php:284 vc_elements/ct_pricing_grid.php:55
+#: vc_elements/ct_pricing_grid.php:157
+msgid "Time"
+msgstr ""
+
+#: inc/theme-options.php:292
+msgid "Logo"
+msgstr ""
+
+#: inc/theme-options.php:299
+msgid "Logo Dark"
+msgstr ""
+
+#: inc/theme-options.php:307
+msgid "Logo Light"
+msgstr ""
+
+#: inc/theme-options.php:315
+msgid "Logo Max height"
+msgstr ""
+
+#: inc/theme-options.php:316
+msgid "Set maximum height for your logo."
+msgstr ""
+
+#: inc/theme-options.php:331
+msgid "Custom Google Font"
+msgstr ""
+
+#: inc/theme-options.php:347 vc_elements/ct_fancybox.php:57
+#: vc_elements/ct_heading.php:377 vc_elements/ct_heading.php:446
+#: vc_elements/ct_text_block.php:45
+msgid "Font Size"
+msgstr ""
+
+#: inc/theme-options.php:356 vc_elements/ct_heading.php:319
+msgid "Letter Spacing"
+msgstr ""
+
+#: inc/theme-options.php:365 vc_elements/ct_heading.php:244
+msgid "Text Transform"
+msgstr ""
+
+#: inc/theme-options.php:367
+msgid "Capitalize"
+msgstr ""
+
+#: inc/theme-options.php:368
+msgid "Uppercase"
+msgstr ""
+
+#: inc/theme-options.php:369
+msgid "Lowercase"
+msgstr ""
+
+#: inc/theme-options.php:370
+msgid "Initial"
+msgstr ""
+
+#: inc/theme-options.php:371 inc/theme-options.php:689
+msgid "Inherit"
+msgstr ""
+
+#: inc/theme-options.php:372
+msgid "None"
+msgstr ""
+
+#: inc/theme-options.php:379
+msgid "Menu Item Color - First Level ( Main Menu )"
+msgstr ""
+
+#: inc/theme-options.php:389
+msgid "Menu Item Color - First Level ( Sticky Menu )"
+msgstr ""
+
+#: inc/theme-options.php:399
+msgid "Menu Item Color - Sub Level"
+msgstr ""
+
+#: inc/theme-options.php:407
+msgid "Button Navigation"
+msgstr ""
+
+#: inc/theme-options.php:415 inc/theme-options.php:787
+#: vc_elements/ct_cta.php:20 vc_elements/ct_fancybox.php:370
+#: vc_elements/ct_pricing_grid.php:85 vc_elements/ct_pricing_grid.php:187
+#: vc_elements/ct_service_grid.php:228 vc_elements/ct_services_carousel.php:196
+#: vc_elements/ct_team_details.php:100 widgets/widget-fancybox.php:117
+msgid "Button Text"
+msgstr ""
+
+#: inc/theme-options.php:421
+msgid "Button Link Type"
+msgstr ""
+
+#: inc/theme-options.php:423
+msgid "Page"
+msgstr ""
+
+#: inc/theme-options.php:424
+msgid "Custom"
+msgstr ""
+
+#: inc/theme-options.php:431
+msgid "Page Link"
+msgstr ""
+
+#: inc/theme-options.php:445
+msgid "Custom Link"
+msgstr ""
+
+#: inc/theme-options.php:453
+msgid "Button Target"
+msgstr ""
+
+#: inc/theme-options.php:455 widgets/widget-fancybox.php:130
+msgid "Self"
+msgstr ""
+
+#: inc/theme-options.php:456 widgets/widget-fancybox.php:131
+msgid "Blank"
+msgstr ""
+
+#: inc/theme-options.php:464
+msgid "Mobile"
+msgstr ""
+
+#: inc/theme-options.php:471
+msgid "Header Background Color"
+msgstr ""
+
+#: inc/theme-options.php:478
+msgid "Header Icon Menu Color"
+msgstr ""
+
+#: inc/theme-options.php:485
+msgid "Menu Background Color"
+msgstr ""
+
+#: inc/theme-options.php:492
+msgid "Menu Item Color"
+msgstr ""
+
+#: inc/theme-options.php:502
+msgid "Search"
+msgstr ""
+
+#: inc/theme-options.php:508
+msgid "Cart"
+msgstr ""
+
+#: inc/theme-options.php:545
+msgid "Background Color Overlay"
+msgstr ""
+
+#: inc/theme-options.php:553 vc_elements/ct_widget_title.php:18
+msgid "Title Color"
+msgstr ""
+
+#: inc/theme-options.php:554
+msgid "Page title color."
+msgstr ""
+
+#: inc/theme-options.php:564
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/theme-options.php:587
+msgid "Content Background Color"
+msgstr ""
+
+#: inc/theme-options.php:594
+msgid "Sidebar Background Color"
+msgstr ""
+
+#: inc/theme-options.php:595
+msgid "Sidebar background color."
+msgstr ""
+
+#: inc/theme-options.php:608
+msgid "Default: Top-130px, Bottom-130px"
+msgstr ""
+
+#: inc/theme-options.php:618
+msgid "Search Form - Text Placeholder"
+msgstr ""
+
+#: inc/theme-options.php:620
+msgid "Default: Search Keywords..."
+msgstr ""
+
+#: inc/theme-options.php:627
+msgid "Archive"
+msgstr ""
+
+#: inc/theme-options.php:635
+msgid "Select a sidebar position for blog home, archive, search..."
+msgstr ""
+
+#: inc/theme-options.php:645 inc/theme-options.php:696
+msgid "Author"
+msgstr ""
+
+#: inc/theme-options.php:646
+msgid "Show author name on each post."
+msgstr ""
+
+#: inc/theme-options.php:652 inc/theme-options.php:703
+msgid "Date"
+msgstr ""
+
+#: inc/theme-options.php:653
+msgid "Show date posted on each post."
+msgstr ""
+
+#: inc/theme-options.php:659 inc/theme-options.php:710
+msgid "Category"
+msgstr ""
+
+#: inc/theme-options.php:660
+msgid "Show category posted on each post."
+msgstr ""
+
+#: inc/theme-options.php:668
+msgid "Single Post"
+msgstr ""
+
+#: inc/theme-options.php:676
+msgid "Select a sidebar position"
+msgstr ""
+
+#: inc/theme-options.php:687
+msgid "Text Align"
+msgstr ""
+
+#: inc/theme-options.php:690
+msgid "Justify"
+msgstr ""
+
+#: inc/theme-options.php:697
+msgid "Show author name on single post."
+msgstr ""
+
+#: inc/theme-options.php:704
+msgid "Show date on single post."
+msgstr ""
+
+#: inc/theme-options.php:711
+msgid "Show category on single post."
+msgstr ""
+
+#: inc/theme-options.php:717
+msgid "Tags"
+msgstr ""
+
+#: inc/theme-options.php:718
+msgid "Show tags on single post."
+msgstr ""
+
+#: inc/theme-options.php:724
+msgid "Social Share"
+msgstr ""
+
+#: inc/theme-options.php:725
+msgid "Show social share on single post."
+msgstr ""
+
+#: inc/theme-options.php:731
+msgid "Comments Form"
+msgstr ""
+
+#: inc/theme-options.php:732
+msgid "Show comments form on single post."
+msgstr ""
+
+#: inc/theme-options.php:739
+msgid "Show navigation on single post."
+msgstr ""
+
+#: inc/theme-options.php:765
+msgid "Back to Top Button"
+msgstr ""
+
+#: inc/theme-options.php:766
+msgid "Show back to top button when scrolled down."
+msgstr ""
+
+#: inc/theme-options.php:774
+msgid "404 Page"
+msgstr ""
+
+#: inc/theme-options.php:799
+msgid "Colors"
+msgstr ""
+
+#: inc/theme-options.php:803
+msgid "Color Main"
+msgstr ""
+
+#: inc/theme-options.php:811
+msgid "Primary Color"
+msgstr ""
+
+#: inc/theme-options.php:818
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/theme-options.php:825
+msgid "Third Color"
+msgstr ""
+
+#: inc/theme-options.php:832
+msgid "Gradient Color Preset 1"
+msgstr ""
+
+#: inc/theme-options.php:842
+msgid "Gradient Color Preset 2"
+msgstr ""
+
+#: inc/theme-options.php:852
+msgid "Gradient Color Preset 3"
+msgstr ""
+
+#: inc/theme-options.php:862
+msgid "Gradient Color Preset 4"
+msgstr ""
+
+#: inc/theme-options.php:872
+msgid "Gradient Color Preset 5"
+msgstr ""
+
+#: inc/theme-options.php:882
+msgid "Gradient Color Preset 6"
+msgstr ""
+
+#: inc/theme-options.php:892
+msgid "Gradient Color Preset 7"
+msgstr ""
+
+#: inc/theme-options.php:902
+msgid "Gradient Color Preset 8"
+msgstr ""
+
+#: inc/theme-options.php:912
+msgid "Gradient Color Preset 9"
+msgstr ""
+
+#: inc/theme-options.php:922
+msgid "Gradient Color Preset 10"
+msgstr ""
+
+#: inc/theme-options.php:932
+msgid "Gradient Color Preset 11"
+msgstr ""
+
+#: inc/theme-options.php:942
+msgid "Gradient Color Preset 12"
+msgstr ""
+
+#: inc/theme-options.php:952
+msgid "Link Colors"
+msgstr ""
+
+#: inc/theme-options.php:969
+msgid "Typography"
+msgstr ""
+
+#: inc/theme-options.php:975
+msgid "Body Default Font"
+msgstr ""
+
+#: inc/theme-options.php:978 inc/theme-options.php:1015
+msgid "Google Font"
+msgstr ""
+
+#: inc/theme-options.php:985
+msgid "Body Google Font"
+msgstr ""
+
+#: inc/theme-options.php:986
+msgid "This will be the default font of your website."
+msgstr ""
+
+#: inc/theme-options.php:1002
+msgid "Body Color"
+msgstr ""
+
+#: inc/theme-options.php:1012
+msgid "Heading Default Font"
+msgstr ""
+
+#: inc/theme-options.php:1022
+msgid "H1"
+msgstr ""
+
+#: inc/theme-options.php:1023
+msgid "This will be the default font for all H1 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1037
+msgid "H2"
+msgstr ""
+
+#: inc/theme-options.php:1038
+msgid "This will be the default font for all H2 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1052
+msgid "H3"
+msgstr ""
+
+#: inc/theme-options.php:1053
+msgid "This will be the default font for all H3 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1067
+msgid "H4"
+msgstr ""
+
+#: inc/theme-options.php:1068
+msgid "This will be the default font for all H4 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1082
+msgid "H5"
+msgstr ""
+
+#: inc/theme-options.php:1083
+msgid "This will be the default font for all H5 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1097
+msgid "H6"
+msgstr ""
+
+#: inc/theme-options.php:1098
+msgid "This will be the default font for all H6 tags of your website."
+msgstr ""
+
+#: inc/theme-options.php:1113
+msgid "Fonts Selectors"
+msgstr ""
+
+#: inc/theme-options.php:1120
+msgid "Custom Font"
+msgstr ""
+
+#: inc/theme-options.php:1121
+msgid "This will be the font that applies to the class selector."
+msgstr ""
+
+#: inc/theme-options.php:1133
+msgid "CSS Selectors"
+msgstr ""
+
+#: inc/theme-options.php:1134
+msgid "Add class selectors to apply above font."
+msgstr ""
+
+#: inc/theme-options.php:1145
+msgid "Social Link"
+msgstr ""
+
+#: inc/theme-options.php:1151
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/theme-options.php:1157
+msgid "Twitter URL"
+msgstr ""
+
+#: inc/theme-options.php:1163
+msgid "Inkedin URL"
+msgstr ""
+
+#: inc/theme-options.php:1169
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/theme-options.php:1175
+msgid "Google URL"
+msgstr ""
+
+#: inc/theme-options.php:1181
+msgid "Skype URL"
+msgstr ""
+
+#: inc/theme-options.php:1187
+msgid "Pinterest URL"
+msgstr ""
+
+#: inc/theme-options.php:1193
+msgid "Vimeo URL"
+msgstr ""
+
+#: inc/theme-options.php:1199
+msgid "Youtube URL"
+msgstr ""
+
+#: inc/theme-options.php:1205
+msgid "Yelp URL"
+msgstr ""
+
+#: inc/theme-options.php:1211
+msgid "Tumblr URL"
+msgstr ""
+
+#: inc/theme-options.php:1217
+msgid "Tripadvisor URL"
+msgstr ""
+
+#: inc/theme-options.php:1228
+msgid "Shop"
+msgstr ""
+
+#: inc/theme-options.php:1235
+msgid "Select a sidebar position for archive shop."
+msgstr ""
+
+#: inc/theme-options.php:1244
+msgid "Products displayed per page"
+msgstr ""
+
+#: inc/theme-options.php:1247
+msgid "Number product to show"
+msgstr ""
+
+#: inc/theme-options.php:1257
+msgid "Content Paddings"
+msgstr ""
+
+#: inc/theme-options.php:1258
+msgid "Content paddings."
+msgstr ""
+
+#: inc/theme-options.php:1276
+msgid "Product Social Share"
+msgstr ""
+
+#: inc/theme-options.php:1285
+msgid "Custom Code"
+msgstr ""
+
+#: inc/theme-options.php:1293
+msgid "Scripts in Header"
+msgstr ""
+
+#: inc/theme-options.php:1294
+msgid "These scripts will be printed in the <head> section."
+msgstr ""
+
+#: inc/theme-options.php:1300
+msgid "Scripts in Footer"
+msgstr ""
+
+#: inc/theme-options.php:1301
+msgid "These scripts will be printed above the </body> tag."
+msgstr ""
+
+#: inc/theme-options.php:1309 inc/theme-options.php:1316
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/theme-options.php:1322
+msgid "CSS Code"
+msgstr ""
+
+#: inc/theme-options.php:1323
+msgid "Advanced CSS Options. You can paste your custom CSS Code here."
+msgstr ""
+
+#: searchform.php:10
+msgid "Search..."
+msgstr ""
+
+#: template-parts/content-none.php:11
+msgid "Nothing Found"
+msgstr ""
+
+#: template-parts/content-none.php:19
+msgid "Ready to publish your first post?"
+msgstr ""
+
+#: template-parts/content-none.php:20
+msgid "Get started here"
+msgstr ""
+
+#: template-parts/content-none.php:25
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:31
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: template-parts/content.php:58 template-parts/content.php:124
+#: template-parts/content.php:158 template-parts/content.php:196
+#: vc_templates/ct_blog_carousel.php:61 vc_templates/ct_blog_grid.php:142
+msgid "View more"
+msgstr ""
+
+#: template-parts/header-layout-2.php:69 template-parts/header-layout-2.php:93
+#: template-parts/header-layout-3.php:49 template-parts/header-layout-3.php:70
+#: template-parts/header-layout-4.php:47 template-parts/header-layout-4.php:68
+#: template-parts/header-layout.php:69 template-parts/header-layout.php:96
+#: woocommerce/wc-function-hooks.php:323
+#, php-format
+msgid "%d"
+msgid_plural "%d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/header-menu.php:23
+msgid "Create New Menu"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:6
+msgid "Collapsible content panels"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:7 vc_elements/ct_blog_carousel.php:8
+#: vc_elements/ct_blog_grid.php:9 vc_elements/ct_button.php:7
+#: vc_elements/ct_client_carousel.php:7 vc_elements/ct_contact_form.php:19
+#: vc_elements/ct_contact_info.php:7 vc_elements/ct_counter.php:7
+#: vc_elements/ct_cta.php:7 vc_elements/ct_dot_animate.php:7
+#: vc_elements/ct_download.php:7 vc_elements/ct_fancybox.php:7
+#: vc_elements/ct_gallery_carousel.php:7 vc_elements/ct_googlemap.php:7
+#: vc_elements/ct_heading.php:7 vc_elements/ct_icon.php:7
+#: vc_elements/ct_image_section.php:7 vc_elements/ct_list_icon.php:7
+#: vc_elements/ct_nav_carousel.php:7 vc_elements/ct_newsletter.php:29
+#: vc_elements/ct_portfolio_carousel.php:7
+#: vc_elements/ct_portfolio_details.php:8 vc_elements/ct_portfolio_grid.php:8
+#: vc_elements/ct_pricing_grid.php:8 vc_elements/ct_process.php:7
+#: vc_elements/ct_row_overlay.php:7 vc_elements/ct_service_grid.php:8
+#: vc_elements/ct_services_carousel.php:7 vc_elements/ct_showcase.php:7
+#: vc_elements/ct_single_image.php:7 vc_elements/ct_space.php:7
+#: vc_elements/ct_team_carousel.php:7 vc_elements/ct_team_details.php:8
+#: vc_elements/ct_team_grid.php:8 vc_elements/ct_testimonial_carousel.php:7
+#: vc_elements/ct_text_block.php:7 vc_elements/ct_video_player.php:7
+#: vc_elements/ct_widget_title.php:7
+msgid "CaseThemes Shortcodes"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:11
+msgid "Active section"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:17
+msgid "Accordion Items"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:19
+msgid "Enter values for accordion item"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:37 vc_elements/ct_custom_vc_pagram.php:135
+#: vc_elements/ct_custom_vc_pagram.php:155
+#: vc_elements/ct_custom_vc_pagram.php:173
+#: vc_elements/ct_custom_vc_pagram.php:194
+#: vc_elements/ct_custom_vc_pagram.php:208
+msgid "Styles"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:47 vc_elements/ct_blog_carousel.php:22
+#: vc_elements/ct_blog_grid.php:256 vc_elements/ct_button.php:300
+#: vc_elements/ct_contact_form.php:97 vc_elements/ct_contact_info.php:153
+#: vc_elements/ct_counter.php:259 vc_elements/ct_cta.php:40
+#: vc_elements/ct_dot_animate.php:12 vc_elements/ct_download.php:136
+#: vc_elements/ct_fancybox.php:416 vc_elements/ct_gallery_carousel.php:28
+#: vc_elements/ct_googlemap.php:208 vc_elements/ct_heading.php:485
+#: vc_elements/ct_icon.php:46 vc_elements/ct_image_section.php:114
+#: vc_elements/ct_list_icon.php:126 vc_elements/ct_nav_carousel.php:66
+#: vc_elements/ct_newsletter.php:95 vc_elements/ct_portfolio_carousel.php:22
+#: vc_elements/ct_portfolio_grid.php:113 vc_elements/ct_pricing_grid.php:262
+#: vc_elements/ct_process.php:88 vc_elements/ct_row_overlay.php:111
+#: vc_elements/ct_service_grid.php:301 vc_elements/ct_services_carousel.php:23
+#: vc_elements/ct_single_image.php:136 vc_elements/ct_team_carousel.php:23
+#: vc_elements/ct_team_details.php:115 vc_elements/ct_team_grid.php:166
+#: vc_elements/ct_testimonial_carousel.php:22 vc_elements/ct_text_block.php:80
+#: vc_elements/ct_video_player.php:33 vc_elements/ct_widget_title.php:25
+msgid "Extra class name"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:49 vc_elements/ct_blog_carousel.php:24
+#: vc_elements/ct_blog_grid.php:258 vc_elements/ct_button.php:302
+#: vc_elements/ct_contact_form.php:99 vc_elements/ct_contact_info.php:155
+#: vc_elements/ct_counter.php:261 vc_elements/ct_cta.php:42
+#: vc_elements/ct_dot_animate.php:14 vc_elements/ct_download.php:138
+#: vc_elements/ct_fancybox.php:418 vc_elements/ct_gallery_carousel.php:30
+#: vc_elements/ct_googlemap.php:210 vc_elements/ct_heading.php:487
+#: vc_elements/ct_icon.php:48 vc_elements/ct_image_section.php:116
+#: vc_elements/ct_list_icon.php:128 vc_elements/ct_nav_carousel.php:68
+#: vc_elements/ct_newsletter.php:97 vc_elements/ct_portfolio_carousel.php:24
+#: vc_elements/ct_portfolio_grid.php:115 vc_elements/ct_pricing_grid.php:264
+#: vc_elements/ct_process.php:90 vc_elements/ct_row_overlay.php:113
+#: vc_elements/ct_service_grid.php:303 vc_elements/ct_services_carousel.php:25
+#: vc_elements/ct_single_image.php:138 vc_elements/ct_team_carousel.php:25
+#: vc_elements/ct_team_details.php:117 vc_elements/ct_team_grid.php:168
+#: vc_elements/ct_testimonial_carousel.php:24 vc_elements/ct_text_block.php:82
+#: vc_elements/ct_video_player.php:35 vc_elements/ct_widget_title.php:27
+msgid ""
+"Style particular content element differently - add a class name and refer to "
+"it in Custom CSS."
+msgstr ""
+
+#: vc_elements/ct_accordion.php:50 vc_elements/ct_accordion.php:59
+#: vc_elements/ct_blog_grid.php:259 vc_elements/ct_contact_form.php:100
+#: vc_elements/ct_contact_form.php:109 vc_elements/ct_contact_info.php:156
+#: vc_elements/ct_contact_info.php:165 vc_elements/ct_counter.php:262
+#: vc_elements/ct_counter.php:271 vc_elements/ct_cta.php:43
+#: vc_elements/ct_cta.php:52 vc_elements/ct_dot_animate.php:15
+#: vc_elements/ct_download.php:139 vc_elements/ct_download.php:148
+#: vc_elements/ct_fancybox.php:419 vc_elements/ct_fancybox.php:428
+#: vc_elements/ct_heading.php:488 vc_elements/ct_heading.php:497
+#: vc_elements/ct_icon.php:49 vc_elements/ct_image_section.php:117
+#: vc_elements/ct_image_section.php:126 vc_elements/ct_list_icon.php:129
+#: vc_elements/ct_list_icon.php:138 vc_elements/ct_newsletter.php:98
+#: vc_elements/ct_portfolio_grid.php:116 vc_elements/ct_portfolio_grid.php:125
+#: vc_elements/ct_pricing_grid.php:265 vc_elements/ct_pricing_grid.php:274
+#: vc_elements/ct_process.php:91 vc_elements/ct_process.php:100
+#: vc_elements/ct_row_overlay.php:114 vc_elements/ct_service_grid.php:304
+#: vc_elements/ct_service_grid.php:313 vc_elements/ct_single_image.php:139
+#: vc_elements/ct_single_image.php:148 vc_elements/ct_team_details.php:118
+#: vc_elements/ct_team_details.php:127 vc_elements/ct_team_grid.php:169
+#: vc_elements/ct_team_grid.php:178 vc_elements/ct_text_block.php:83
+#: vc_elements/ct_text_block.php:92 vc_elements/ct_video_player.php:36
+#: vc_elements/ct_video_player.php:45 vc_elements/ct_widget_title.php:28
+#: vc_elements/ct_widget_title.php:37
+msgid "Extra"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:54 vc_elements/ct_button.php:307
+#: vc_elements/ct_contact_form.php:104 vc_elements/ct_contact_info.php:160
+#: vc_elements/ct_counter.php:266 vc_elements/ct_cta.php:47
+#: vc_elements/ct_download.php:143 vc_elements/ct_fancybox.php:423
+#: vc_elements/ct_gallery_carousel.php:35 vc_elements/ct_heading.php:492
+#: vc_elements/ct_image_section.php:121 vc_elements/ct_list_icon.php:133
+#: vc_elements/ct_nav_carousel.php:72 vc_elements/ct_portfolio_grid.php:120
+#: vc_elements/ct_pricing_grid.php:269 vc_elements/ct_process.php:95
+#: vc_elements/ct_service_grid.php:308 vc_elements/ct_single_image.php:143
+#: vc_elements/ct_team_carousel.php:30 vc_elements/ct_team_details.php:122
+#: vc_elements/ct_team_grid.php:173 vc_elements/ct_text_block.php:87
+#: vc_elements/ct_video_player.php:40 vc_elements/ct_widget_title.php:32
+msgid "Animation Style"
+msgstr ""
+
+#: vc_elements/ct_accordion.php:56 vc_elements/ct_button.php:309
+#: vc_elements/ct_contact_form.php:106 vc_elements/ct_contact_info.php:162
+#: vc_elements/ct_counter.php:268 vc_elements/ct_cta.php:49
+#: vc_elements/ct_custom_vc_pagram.php:112 vc_elements/ct_download.php:145
+#: vc_elements/ct_fancybox.php:425 vc_elements/ct_gallery_carousel.php:37
+#: vc_elements/ct_heading.php:494 vc_elements/ct_image_section.php:123
+#: vc_elements/ct_list_icon.php:135 vc_elements/ct_nav_carousel.php:74
+#: vc_elements/ct_portfolio_grid.php:122 vc_elements/ct_pricing_grid.php:271
+#: vc_elements/ct_process.php:97 vc_elements/ct_service_grid.php:310
+#: vc_elements/ct_single_image.php:145 vc_elements/ct_team_carousel.php:32
+#: vc_elements/ct_team_details.php:124 vc_elements/ct_team_grid.php:175
+#: vc_elements/ct_text_block.php:89 vc_elements/ct_video_player.php:42
+#: vc_elements/ct_widget_title.php:34
+msgid "Choose your animation style"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:7
+msgid "Post in Carousel"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:15 vc_elements/ct_blog_grid.php:15
+#: vc_elements/ct_contact_info.php:14 vc_elements/ct_counter.php:15
+#: vc_elements/ct_download.php:14 vc_elements/ct_fancybox.php:15
+#: vc_elements/ct_heading.php:13 vc_elements/ct_list_icon.php:14
+#: vc_elements/ct_portfolio_carousel.php:15
+#: vc_elements/ct_portfolio_grid.php:14 vc_elements/ct_pricing_grid.php:14
+#: vc_elements/ct_service_grid.php:14 vc_elements/ct_services_carousel.php:15
+#: vc_elements/ct_team_carousel.php:15 vc_elements/ct_team_details.php:14
+#: vc_elements/ct_team_grid.php:14 vc_elements/ct_testimonial_carousel.php:15
+msgid "Shortcode Template"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:18 vc_elements/ct_blog_carousel.php:25
+#: vc_elements/ct_blog_grid.php:18 vc_elements/ct_contact_info.php:17
+#: vc_elements/ct_counter.php:17 vc_elements/ct_download.php:17
+#: vc_elements/ct_fancybox.php:17 vc_elements/ct_fancybox.php:29
+#: vc_elements/ct_heading.php:16 vc_elements/ct_list_icon.php:17
+#: vc_elements/ct_portfolio_carousel.php:17
+#: vc_elements/ct_portfolio_carousel.php:25
+#: vc_elements/ct_portfolio_grid.php:17 vc_elements/ct_pricing_grid.php:17
+#: vc_elements/ct_service_grid.php:17 vc_elements/ct_services_carousel.php:17
+#: vc_elements/ct_services_carousel.php:26 vc_elements/ct_team_carousel.php:18
+#: vc_elements/ct_team_carousel.php:26 vc_elements/ct_team_carousel.php:35
+#: vc_elements/ct_team_details.php:17 vc_elements/ct_team_grid.php:17
+#: vc_elements/ct_testimonial_carousel.php:17
+#: vc_elements/ct_testimonial_carousel.php:25
+msgid "Template"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:29 vc_elements/ct_blog_grid.php:22
+msgid "Custom Source"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:33 vc_elements/ct_blog_carousel.php:50
+#: vc_elements/ct_blog_carousel.php:68 vc_elements/ct_blog_carousel.php:82
+#: vc_elements/ct_blog_carousel.php:93 vc_elements/ct_blog_carousel.php:100
+#: vc_elements/ct_blog_carousel.php:109 vc_elements/ct_blog_grid.php:26
+#: vc_elements/ct_blog_grid.php:43 vc_elements/ct_blog_grid.php:61
+#: vc_elements/ct_blog_grid.php:75 vc_elements/ct_blog_grid.php:86
+#: vc_elements/ct_blog_grid.php:93 vc_elements/ct_blog_grid.php:101
+#: vc_elements/ct_portfolio_carousel.php:33
+#: vc_elements/ct_portfolio_carousel.php:40
+#: vc_elements/ct_portfolio_carousel.php:46
+#: vc_elements/ct_portfolio_carousel.php:54
+#: vc_elements/ct_portfolio_carousel.php:62
+#: vc_elements/ct_portfolio_carousel.php:72
+#: vc_elements/ct_portfolio_grid.php:25 vc_elements/ct_portfolio_grid.php:32
+#: vc_elements/ct_portfolio_grid.php:38 vc_elements/ct_portfolio_grid.php:46
+#: vc_elements/ct_portfolio_grid.php:54 vc_elements/ct_portfolio_grid.php:64
+#: vc_elements/ct_pricing_grid.php:26 vc_elements/ct_pricing_grid.php:39
+#: vc_elements/ct_pricing_grid.php:45 vc_elements/ct_pricing_grid.php:51
+#: vc_elements/ct_pricing_grid.php:57 vc_elements/ct_pricing_grid.php:64
+#: vc_elements/ct_pricing_grid.php:87 vc_elements/ct_pricing_grid.php:95
+#: vc_elements/ct_pricing_grid.php:110 vc_elements/ct_pricing_grid.php:121
+#: vc_elements/ct_pricing_grid.php:141 vc_elements/ct_pricing_grid.php:147
+#: vc_elements/ct_pricing_grid.php:153 vc_elements/ct_pricing_grid.php:159
+#: vc_elements/ct_pricing_grid.php:166 vc_elements/ct_pricing_grid.php:189
+#: vc_elements/ct_pricing_grid.php:197 vc_elements/ct_team_carousel.php:44
+#: vc_elements/ct_team_carousel.php:58 vc_elements/ct_team_carousel.php:65
+#: vc_elements/ct_team_carousel.php:72 vc_elements/ct_team_carousel.php:80
+#: vc_elements/ct_team_carousel.php:88 vc_elements/ct_team_carousel.php:134
+#: vc_elements/ct_team_carousel.php:148 vc_elements/ct_team_carousel.php:155
+#: vc_elements/ct_team_carousel.php:162 vc_elements/ct_team_carousel.php:170
+#: vc_elements/ct_team_carousel.php:181 vc_elements/ct_team_carousel.php:195
+#: vc_elements/ct_team_carousel.php:202 vc_elements/ct_team_carousel.php:209
+#: vc_elements/ct_team_carousel.php:217 vc_elements/ct_team_carousel.php:249
+#: vc_elements/ct_team_details.php:24 vc_elements/ct_team_details.php:30
+#: vc_elements/ct_team_details.php:38 vc_elements/ct_team_details.php:67
+#: vc_elements/ct_team_details.php:75 vc_elements/ct_team_details.php:82
+#: vc_elements/ct_team_details.php:89 vc_elements/ct_team_details.php:96
+#: vc_elements/ct_team_details.php:103 vc_elements/ct_team_details.php:111
+#: vc_elements/ct_team_grid.php:25 vc_elements/ct_team_grid.php:33
+#: vc_elements/ct_team_grid.php:40 vc_elements/ct_team_grid.php:46
+#: vc_elements/ct_team_grid.php:54 vc_elements/ct_team_grid.php:86
+#: vc_elements/ct_team_grid.php:117
+msgid "Source Settings"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:37 vc_elements/ct_blog_grid.php:30
+msgid "Select Categories"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:39 vc_elements/ct_blog_grid.php:32
+msgid "Leave blank to select all category"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:55 vc_elements/ct_blog_grid.php:48
+msgid "Select Post Name"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:57 vc_elements/ct_blog_grid.php:50
+msgid "Leave blank to show all post"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:72 vc_elements/ct_blog_grid.php:65
+msgid "Order by"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:86 vc_elements/ct_blog_grid.php:79
+msgid "Sort order"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:97 vc_elements/ct_blog_grid.php:90
+msgid "Total items"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:101
+msgid "Set max limit for items in carousel. Enter number only"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:105
+msgid "Image Size"
+msgstr ""
+
+#: vc_elements/ct_blog_carousel.php:108
+#: vc_elements/ct_portfolio_carousel.php:71
+#: vc_elements/ct_portfolio_grid.php:63 vc_elements/ct_team_details.php:74
+#: vc_elements/ct_team_grid.php:116
+msgid ""
+"Enter image size (Example: 'thumbnail', 'medium', 'large', 'full' or other "
+"sizes defined by theme). Alternatively enter size in pixels (Example: "
+"200x100 (Width x Height)."
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:5
+msgid "Blog Grid"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:8
+msgid "Posts in masonry grid"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:94
+msgid "Set max limit for items in grid. Enter number only"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:98
+msgid "Button Text - View more"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:102
+msgid "Default: View more"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:106 vc_elements/ct_gallery_carousel.php:20
+#: vc_elements/ct_portfolio_carousel.php:68
+#: vc_elements/ct_portfolio_grid.php:60 vc_elements/ct_single_image.php:52
+#: vc_elements/ct_team_carousel.php:245 vc_elements/ct_team_details.php:71
+#: vc_elements/ct_team_grid.php:113 vc_elements/ct_video_player.php:26
+msgid "Image size"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:109
+msgid ""
+"Enter image size (Example: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"other sizes defined by theme). Alternatively enter size in pixels (Example: "
+"200x100 (Width x Height). Enter multiple sizes (Example: "
+"100x100,200x200,300x300))."
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:110 vc_elements/ct_blog_grid.php:130
+#: vc_elements/ct_blog_grid.php:151 vc_elements/ct_blog_grid.php:170
+#: vc_elements/ct_blog_grid.php:186 vc_elements/ct_blog_grid.php:201
+#: vc_elements/ct_blog_grid.php:216 vc_elements/ct_blog_grid.php:231
+#: vc_elements/ct_blog_grid.php:246
+msgid "Grid Settings"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:120
+msgid "Filter on Masonry"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:140
+msgid "Pagination Type"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:155
+msgid "Default Title"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:158
+msgid "Filter"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:159
+msgid "Enter default title for filter option display, empty: All"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:167
+msgid "Item Gap"
+msgstr ""
+
+#: vc_elements/ct_blog_grid.php:171
+msgid "Select gap between grid elements. Enter number only"
+msgstr ""
+
+#: vc_elements/ct_button.php:6
+msgid "Button Displayed"
+msgstr ""
+
+#: vc_elements/ct_button.php:11 vc_elements/ct_heading.php:31
+msgid "Text"
+msgstr ""
+
+#: vc_elements/ct_button.php:15 vc_elements/ct_button.php:23
+#: vc_elements/ct_button.php:36 vc_elements/ct_button.php:47
+#: vc_elements/ct_button.php:59 vc_elements/ct_button.php:71
+#: vc_elements/ct_button.php:83 vc_elements/ct_button.php:95
+#: vc_elements/ct_button.php:104 vc_elements/ct_button.php:112
+#: vc_elements/ct_button.php:120 vc_elements/ct_button.php:128
+#: vc_elements/ct_button.php:138 vc_elements/ct_button.php:146
+#: vc_elements/ct_button.php:154 vc_elements/ct_button.php:162
+#: vc_elements/ct_button.php:303 vc_elements/ct_button.php:312
+msgid "Button Settings"
+msgstr ""
+
+#: vc_elements/ct_button.php:27
+msgid "Button Style"
+msgstr ""
+
+#: vc_elements/ct_button.php:40
+msgid "Button Size"
+msgstr ""
+
+#: vc_elements/ct_button.php:51
+msgid "Align Large"
+msgstr ""
+
+#: vc_elements/ct_button.php:63
+msgid "Align Medium"
+msgstr ""
+
+#: vc_elements/ct_button.php:75
+msgid "Align Small"
+msgstr ""
+
+#: vc_elements/ct_button.php:87
+msgid "Align Mini"
+msgstr ""
+
+#: vc_elements/ct_button.php:100
+msgid "Padding Top"
+msgstr ""
+
+#: vc_elements/ct_button.php:108
+msgid "Padding Right"
+msgstr ""
+
+#: vc_elements/ct_button.php:116
+msgid "Padding Bottom"
+msgstr ""
+
+#: vc_elements/ct_button.php:124
+msgid "Padding Left"
+msgstr ""
+
+#: vc_elements/ct_button.php:134
+msgid "Border Radius Top"
+msgstr ""
+
+#: vc_elements/ct_button.php:142
+msgid "Border Radius Right"
+msgstr ""
+
+#: vc_elements/ct_button.php:150
+msgid "Border Radius Bottom"
+msgstr ""
+
+#: vc_elements/ct_button.php:158
+msgid "Border Radius Left"
+msgstr ""
+
+#: vc_elements/ct_button.php:166 vc_elements/ct_contact_info.php:56
+#: vc_elements/ct_counter.php:123 vc_elements/ct_download.php:39
+#: vc_elements/ct_fancybox.php:204 vc_elements/ct_list_icon.php:29
+#: vc_elements/ct_portfolio_details.php:37 vc_elements/ct_service_grid.php:47
+#: vc_elements/ct_services_carousel.php:57
+msgid "Icon Library"
+msgstr ""
+
+#: vc_elements/ct_button.php:168 vc_elements/ct_counter.php:125
+#: vc_elements/ct_fancybox.php:206 vc_elements/ct_portfolio_details.php:39
+#: vc_elements/ct_service_grid.php:49 vc_elements/ct_services_carousel.php:59
+msgid "Font Awesome 4"
+msgstr ""
+
+#: vc_elements/ct_button.php:169 vc_elements/ct_contact_info.php:59
+#: vc_elements/ct_counter.php:126 vc_elements/ct_download.php:42
+#: vc_elements/ct_fancybox.php:207 vc_elements/ct_list_icon.php:32
+#: vc_elements/ct_portfolio_details.php:40 vc_elements/ct_service_grid.php:50
+#: vc_elements/ct_services_carousel.php:60
+msgid "Font Awesome 5"
+msgstr ""
+
+#: vc_elements/ct_button.php:170 vc_elements/ct_contact_info.php:60
+#: vc_elements/ct_counter.php:127 vc_elements/ct_download.php:43
+#: vc_elements/ct_fancybox.php:208 vc_elements/ct_list_icon.php:33
+#: vc_elements/ct_portfolio_details.php:41 vc_elements/ct_service_grid.php:51
+#: vc_elements/ct_services_carousel.php:61
+msgid "Material Design"
+msgstr ""
+
+#: vc_elements/ct_button.php:171 vc_elements/ct_counter.php:129
+#: vc_elements/ct_fancybox.php:210 vc_elements/ct_portfolio_details.php:43
+#: vc_elements/ct_service_grid.php:53 vc_elements/ct_services_carousel.php:63
+msgid "ET Line"
+msgstr ""
+
+#: vc_elements/ct_button.php:172
+msgid "Themify"
+msgstr ""
+
+#: vc_elements/ct_button.php:175 vc_elements/ct_contact_info.php:64
+#: vc_elements/ct_counter.php:133 vc_elements/ct_download.php:47
+#: vc_elements/ct_fancybox.php:214 vc_elements/ct_list_icon.php:37
+#: vc_elements/ct_portfolio_details.php:47 vc_elements/ct_service_grid.php:57
+#: vc_elements/ct_services_carousel.php:67
+msgid "Select icon library."
+msgstr ""
+
+#: vc_elements/ct_button.php:176 vc_elements/ct_button.php:192
+#: vc_elements/ct_button.php:209 vc_elements/ct_button.php:227
+#: vc_elements/ct_button.php:243 vc_elements/ct_button.php:259
+#: vc_elements/ct_button.php:271 vc_elements/ct_button.php:282
+#: vc_elements/ct_button.php:292 vc_elements/ct_contact_info.php:65
+#: vc_elements/ct_contact_info.php:81 vc_elements/ct_contact_info.php:98
+#: vc_elements/ct_contact_info.php:115 vc_elements/ct_contact_info.php:127
+#: vc_elements/ct_contact_info.php:147 vc_elements/ct_counter.php:99
+#: vc_elements/ct_counter.php:119 vc_elements/ct_counter.php:138
+#: vc_elements/ct_counter.php:154 vc_elements/ct_counter.php:171
+#: vc_elements/ct_counter.php:189 vc_elements/ct_counter.php:201
+#: vc_elements/ct_counter.php:221 vc_elements/ct_counter.php:237
+#: vc_elements/ct_counter.php:253 vc_elements/ct_download.php:48
+#: vc_elements/ct_download.php:64 vc_elements/ct_download.php:81
+#: vc_elements/ct_download.php:98 vc_elements/ct_download.php:110
+#: vc_elements/ct_download.php:130 vc_elements/ct_fancybox.php:156
+#: vc_elements/ct_fancybox.php:172 vc_elements/ct_fancybox.php:200
+#: vc_elements/ct_fancybox.php:219 vc_elements/ct_fancybox.php:235
+#: vc_elements/ct_fancybox.php:252 vc_elements/ct_fancybox.php:270
+#: vc_elements/ct_fancybox.php:283 vc_elements/ct_fancybox.php:304
+#: vc_elements/ct_fancybox.php:320 vc_elements/ct_fancybox.php:336
+#: vc_elements/ct_fancybox.php:344 vc_elements/ct_fancybox.php:358
+#: vc_elements/ct_icon.php:12 vc_elements/ct_icon.php:19
+#: vc_elements/ct_list_icon.php:38 vc_elements/ct_list_icon.php:54
+#: vc_elements/ct_list_icon.php:71 vc_elements/ct_list_icon.php:88
+#: vc_elements/ct_list_icon.php:100 vc_elements/ct_list_icon.php:120
+#: vc_elements/ct_pricing_grid.php:131 vc_elements/ct_team_carousel.php:92
+#: vc_elements/ct_team_carousel.php:221 vc_elements/ct_team_details.php:42
+#: vc_elements/ct_team_grid.php:58 vc_elements/ct_team_grid.php:90
+msgid "Icon"
+msgstr ""
+
+#: vc_elements/ct_button.php:180 vc_elements/ct_contact_info.php:69
+#: vc_elements/ct_counter.php:142 vc_elements/ct_download.php:52
+#: vc_elements/ct_fancybox.php:223 vc_elements/ct_list_icon.php:42
+#: vc_elements/ct_portfolio_details.php:51 vc_elements/ct_service_grid.php:61
+#: vc_elements/ct_services_carousel.php:71
+msgid "Icon Material"
+msgstr ""
+
+#: vc_elements/ct_button.php:191 vc_elements/ct_button.php:208
+#: vc_elements/ct_button.php:226 vc_elements/ct_button.php:242
+#: vc_elements/ct_button.php:258 vc_elements/ct_contact_info.php:80
+#: vc_elements/ct_contact_info.php:97 vc_elements/ct_contact_info.php:114
+#: vc_elements/ct_contact_info.php:146 vc_elements/ct_counter.php:153
+#: vc_elements/ct_counter.php:170 vc_elements/ct_counter.php:188
+#: vc_elements/ct_counter.php:220 vc_elements/ct_counter.php:236
+#: vc_elements/ct_counter.php:252 vc_elements/ct_download.php:63
+#: vc_elements/ct_download.php:80 vc_elements/ct_download.php:97
+#: vc_elements/ct_download.php:129 vc_elements/ct_fancybox.php:234
+#: vc_elements/ct_fancybox.php:251 vc_elements/ct_fancybox.php:269
+#: vc_elements/ct_fancybox.php:303 vc_elements/ct_fancybox.php:319
+#: vc_elements/ct_fancybox.php:335 vc_elements/ct_icon.php:27
+#: vc_elements/ct_list_icon.php:53 vc_elements/ct_list_icon.php:70
+#: vc_elements/ct_list_icon.php:87 vc_elements/ct_list_icon.php:119
+#: vc_elements/ct_portfolio_details.php:62
+#: vc_elements/ct_portfolio_details.php:78
+#: vc_elements/ct_portfolio_details.php:95
+#: vc_elements/ct_portfolio_details.php:127
+#: vc_elements/ct_portfolio_details.php:142
+#: vc_elements/ct_portfolio_details.php:157 vc_elements/ct_service_grid.php:72
+#: vc_elements/ct_service_grid.php:88 vc_elements/ct_service_grid.php:105
+#: vc_elements/ct_service_grid.php:137 vc_elements/ct_service_grid.php:152
+#: vc_elements/ct_service_grid.php:167 vc_elements/ct_services_carousel.php:82
+#: vc_elements/ct_services_carousel.php:98
+#: vc_elements/ct_services_carousel.php:115
+#: vc_elements/ct_services_carousel.php:147
+#: vc_elements/ct_services_carousel.php:162
+#: vc_elements/ct_services_carousel.php:177
+#: vc_elements/ct_team_carousel.php:100 vc_elements/ct_team_carousel.php:229
+#: vc_elements/ct_team_details.php:50 vc_elements/ct_team_grid.php:66
+#: vc_elements/ct_team_grid.php:98
+msgid "Select icon from library."
+msgstr ""
+
+#: vc_elements/ct_button.php:196 vc_elements/ct_contact_info.php:85
+#: vc_elements/ct_counter.php:158 vc_elements/ct_download.php:68
+#: vc_elements/ct_fancybox.php:239 vc_elements/ct_list_icon.php:58
+#: vc_elements/ct_portfolio_details.php:66 vc_elements/ct_service_grid.php:76
+#: vc_elements/ct_services_carousel.php:86
+msgid "Icon FontAwesome 4"
+msgstr ""
+
+#: vc_elements/ct_button.php:214 vc_elements/ct_contact_info.php:102
+#: vc_elements/ct_counter.php:176 vc_elements/ct_download.php:85
+#: vc_elements/ct_fancybox.php:257 vc_elements/ct_list_icon.php:75
+#: vc_elements/ct_portfolio_details.php:83 vc_elements/ct_service_grid.php:93
+#: vc_elements/ct_services_carousel.php:103
+msgid "Icon FontAwesome 5"
+msgstr ""
+
+#: vc_elements/ct_button.php:231 vc_elements/ct_counter.php:225
+#: vc_elements/ct_fancybox.php:308 vc_elements/ct_portfolio_details.php:131
+#: vc_elements/ct_service_grid.php:141 vc_elements/ct_services_carousel.php:151
+msgid "Icon ET Line"
+msgstr ""
+
+#: vc_elements/ct_button.php:247
+msgid "Icon Themify"
+msgstr ""
+
+#: vc_elements/ct_button.php:263 vc_elements/ct_contact_info.php:119
+#: vc_elements/ct_counter.php:193 vc_elements/ct_download.php:102
+#: vc_elements/ct_fancybox.php:275 vc_elements/ct_list_icon.php:92
+#: vc_elements/ct_portfolio_details.php:100 vc_elements/ct_service_grid.php:110
+#: vc_elements/ct_services_carousel.php:120
+msgid "Icon Weight"
+msgstr ""
+
+#: vc_elements/ct_button.php:279
+msgid "Icon Font Size"
+msgstr ""
+
+#: vc_elements/ct_button.php:281
+msgid "Enter number."
+msgstr ""
+
+#: vc_elements/ct_button.php:286
+msgid "Icon Position"
+msgstr ""
+
+#: vc_elements/ct_client_carousel.php:6
+msgid "Clients Displayed"
+msgstr ""
+
+#: vc_elements/ct_client_carousel.php:13
+msgid "Client Item"
+msgstr ""
+
+#: vc_elements/ct_client_carousel.php:19 vc_elements/ct_image_section.php:21
+#: vc_elements/ct_portfolio_carousel.php:58
+#: vc_elements/ct_portfolio_grid.php:50 vc_elements/ct_process.php:35
+#: vc_elements/ct_showcase.php:27 vc_elements/ct_single_image.php:12
+#: vc_elements/ct_team_carousel.php:54 vc_elements/ct_team_carousel.php:144
+#: vc_elements/ct_team_carousel.php:191 vc_elements/ct_team_details.php:63
+#: vc_elements/ct_team_grid.php:29 vc_elements/ct_testimonial_carousel.php:59
+#: vc_elements/ct_testimonial_carousel.php:103
+#: vc_elements/ct_testimonial_carousel.php:154
+msgid "Image"
+msgstr ""
+
+#: vc_elements/ct_client_carousel.php:22 vc_elements/ct_image_section.php:24
+#: vc_elements/ct_portfolio_carousel.php:61
+#: vc_elements/ct_portfolio_grid.php:53 vc_elements/ct_process.php:38
+#: vc_elements/ct_single_image.php:15 vc_elements/ct_team_carousel.php:57
+#: vc_elements/ct_team_carousel.php:147 vc_elements/ct_team_carousel.php:194
+#: vc_elements/ct_team_details.php:66 vc_elements/ct_team_grid.php:32
+msgid "Select image from media library."
+msgstr ""
+
+#: vc_elements/ct_client_carousel.php:36
+msgid "Hover Style"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:11
+msgid "No contact forms found"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:37
+msgid "Box Background Color"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:50
+msgid "Fields Background Color"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:75 vc_elements/ct_fancybox.php:104
+#: vc_elements/ct_fancybox.php:107 vc_elements/ct_fancybox.php:128
+#: vc_elements/ct_heading.php:439 vc_elements/ct_heading.php:442
+#: vc_elements/ct_heading.php:450 vc_elements/ct_heading.php:458
+#: vc_elements/ct_heading.php:473 vc_elements/ct_heading.php:480
+#: vc_elements/ct_process.php:28 widgets/widget-fancybox.php:111
+msgid "Description"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:87
+msgid "Select Contact Form"
+msgstr ""
+
+#: vc_elements/ct_contact_form.php:92
+msgid "Choose previously created contact form from the drop down list."
+msgstr ""
+
+#: vc_elements/ct_contact_info.php:6
+msgid "Contact Info Displayed"
+msgstr ""
+
+#: vc_elements/ct_contact_info.php:36 vc_elements/ct_heading.php:364
+#: vc_elements/ct_heading.php:367 vc_elements/ct_heading.php:381
+#: vc_elements/ct_heading.php:395 vc_elements/ct_heading.php:408
+#: vc_elements/ct_heading.php:427 vc_elements/ct_newsletter.php:66
+#: vc_elements/ct_portfolio_carousel.php:44
+#: vc_elements/ct_portfolio_grid.php:36
+msgid "Sub Title"
+msgstr ""
+
+#: vc_elements/ct_contact_info.php:58 vc_elements/ct_download.php:41
+#: vc_elements/ct_list_icon.php:31
+msgid "Font Awesome"
+msgstr ""
+
+#: vc_elements/ct_contact_info.php:61 vc_elements/ct_contact_info.php:135
+#: vc_elements/ct_counter.php:128 vc_elements/ct_counter.php:209
+#: vc_elements/ct_download.php:44 vc_elements/ct_download.php:118
+#: vc_elements/ct_fancybox.php:209 vc_elements/ct_fancybox.php:292
+#: vc_elements/ct_list_icon.php:34 vc_elements/ct_list_icon.php:108
+#: vc_elements/ct_portfolio_details.php:42
+#: vc_elements/ct_portfolio_details.php:116 vc_elements/ct_service_grid.php:52
+#: vc_elements/ct_service_grid.php:126 vc_elements/ct_services_carousel.php:62
+#: vc_elements/ct_services_carousel.php:136
+msgid "Flaticon"
+msgstr ""
+
+#: vc_elements/ct_counter.php:6
+msgid "Counter Displayed"
+msgstr ""
+
+#: vc_elements/ct_counter.php:31 vc_elements/ct_counter.php:61
+#: vc_elements/ct_heading.php:405 vc_elements/ct_heading.php:477
+#: vc_elements/ct_icon.php:38 vc_elements/ct_row_overlay.php:36
+msgid "Color"
+msgstr ""
+
+#: vc_elements/ct_counter.php:40 vc_elements/ct_counter.php:43
+#: vc_elements/ct_counter.php:50 vc_elements/ct_counter.php:57
+#: vc_elements/ct_counter.php:64 vc_elements/ct_counter.php:75
+#: vc_elements/ct_counter.php:81
+msgid "Digit"
+msgstr ""
+
+#: vc_elements/ct_counter.php:47
+msgid "Prefix"
+msgstr ""
+
+#: vc_elements/ct_counter.php:54
+msgid "Suffix"
+msgstr ""
+
+#: vc_elements/ct_counter.php:69
+msgid "Use Grouping"
+msgstr ""
+
+#: vc_elements/ct_counter.php:79
+msgid "Separator"
+msgstr ""
+
+#: vc_elements/ct_counter.php:93 vc_elements/ct_fancybox.php:166
+msgid "Icon Type"
+msgstr ""
+
+#: vc_elements/ct_counter.php:109 vc_elements/ct_fancybox.php:190
+#: vc_elements/ct_service_grid.php:220
+msgid "Icon Image"
+msgstr ""
+
+#: vc_elements/ct_counter.php:112 vc_elements/ct_fancybox.php:193
+#: vc_elements/ct_pricing_grid.php:134 vc_elements/ct_service_grid.php:223
+#: vc_elements/ct_showcase.php:30
+msgid "Select icon image from media library."
+msgstr ""
+
+#: vc_elements/ct_counter.php:130 vc_elements/ct_fancybox.php:211
+#: vc_elements/ct_portfolio_details.php:44 vc_elements/ct_service_grid.php:54
+#: vc_elements/ct_services_carousel.php:64
+msgid "7 Stroke"
+msgstr ""
+
+#: vc_elements/ct_counter.php:241 vc_elements/ct_fancybox.php:324
+#: vc_elements/ct_portfolio_details.php:146 vc_elements/ct_service_grid.php:156
+#: vc_elements/ct_services_carousel.php:166
+msgid "Icon 7 Stroke"
+msgstr ""
+
+#: vc_elements/ct_cta.php:6
+msgid "Call to action Displayed"
+msgstr ""
+
+#: vc_elements/ct_cta.php:12
+msgid "Element Title"
+msgstr ""
+
+#: vc_elements/ct_cta.php:28 vc_elements/ct_fancybox.php:384
+#: vc_elements/ct_pricing_grid.php:92 vc_elements/ct_pricing_grid.php:194
+#: vc_elements/ct_service_grid.php:233 vc_elements/ct_services_carousel.php:202
+#: vc_elements/ct_team_details.php:108 widgets/widget-fancybox.php:123
+msgid "Button Link"
+msgstr ""
+
+#: vc_elements/ct_cta.php:34 vc_elements/ct_single_image.php:128
+#: vc_elements/ct_text_block.php:72
+msgid "Css"
+msgstr ""
+
+#: vc_elements/ct_cta.php:36 vc_elements/ct_single_image.php:130
+#: vc_elements/ct_text_block.php:74
+msgid "Design options"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:8 vc_elements/ct_custom_vc_pagram.php:46
+#: vc_elements/ct_custom_vc_pagram.php:58
+#: vc_elements/ct_custom_vc_pagram.php:93
+msgid "Custom Style"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:22
+#: vc_elements/ct_custom_vc_pagram.php:52
+#: vc_elements/ct_custom_vc_pagram.php:72
+#: vc_elements/ct_custom_vc_pagram.php:87
+#: vc_elements/ct_custom_vc_pagram.php:104
+#: vc_elements/ct_custom_vc_pagram.php:115
+msgid "Theme Custom"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:28
+msgid "Background Image Position"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:40
+msgid "Design Options"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:78
+msgid "Column Offset"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:110
+msgid "Animation"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:186
+msgid "Image alignment small (768px < Screen < 991px)"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:200
+msgid "Image alignment small (Screen < 767px)"
+msgstr ""
+
+#: vc_elements/ct_custom_vc_pagram.php:217
+msgid "Menu Style"
+msgstr ""
+
+#: vc_elements/ct_dot_animate.php:6
+msgid "Dot animated background for Row."
+msgstr ""
+
+#: vc_elements/ct_download.php:6
+msgid "Donwload Displayed"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:6
+msgid "Fancy Box Displayed"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:21
+msgid "Preset Color"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:49 vc_elements/ct_fancybox.php:125
+#: vc_elements/ct_heading.php:327 vc_elements/ct_text_block.php:27
+msgid "Text Color"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:65 vc_elements/ct_heading.php:391
+#: vc_elements/ct_heading.php:454 vc_elements/ct_text_block.php:52
+msgid "Line Height"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:74
+msgid "Number Order"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:88
+msgid "Number Color"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:148
+msgid "Icon Box Preset"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:341 vc_elements/ct_service_grid.php:172
+#: vc_elements/ct_services_carousel.php:182
+msgid "Icon Color"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:355 vc_elements/ct_service_grid.php:179
+#: vc_elements/ct_services_carousel.php:189
+msgid "Icon Background Color"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:373 vc_elements/ct_fancybox.php:387
+msgid "Button"
+msgstr ""
+
+#: vc_elements/ct_fancybox.php:399 vc_elements/ct_service_grid.php:186
+#: vc_elements/ct_team_carousel.php:77
+msgid "Item Link"
+msgstr ""
+
+#: vc_elements/ct_gallery_carousel.php:6
+msgid "Image Gallery Displayed"
+msgstr ""
+
+#: vc_elements/ct_gallery_carousel.php:12
+msgid "Images"
+msgstr ""
+
+#: vc_elements/ct_gallery_carousel.php:15
+msgid "Select images from media library."
+msgstr ""
+
+#: vc_elements/ct_gallery_carousel.php:23 vc_elements/ct_team_carousel.php:248
+#: vc_elements/ct_video_player.php:29
+msgid ""
+"Enter image size (Example: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"other sizes defined by theme). Alternatively enter size in pixels (Example: "
+"200x100 (Width x Height)."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:6
+msgid "Google Map Displayed"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:11
+msgid "API Key"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:14
+msgid ""
+"Enter you api key of map, get key from (//console.developers.google.com)"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:21
+msgid "Enter address of Map"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:25
+msgid "Coordinate"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:28
+msgid "Enter coordinate of Map, format input (latitude, longitude)"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:32
+msgid "Click Show Info window"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:35 vc_elements/ct_googlemap.php:148
+#: vc_elements/ct_googlemap.php:157 vc_elements/ct_googlemap.php:166
+#: vc_elements/ct_googlemap.php:175 vc_elements/ct_googlemap.php:184
+#: vc_elements/ct_googlemap.php:193 vc_elements/ct_googlemap.php:202
+msgid "Yes, please"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:37
+msgid "Click a marker and show info window (Default Show)."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:41
+msgid "Marker Coordinate"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:44
+msgid "Enter marker coordinate of Map, format input (latitude, longitude)"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:48
+msgid "Marker Title"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:51
+msgid "Enter Title Info windows for marker"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:55
+msgid "Marker Description"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:58
+msgid "Enter Description Info windows for marker"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:62
+msgid "Marker Icon"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:65
+msgid "Select image icon for marker"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:69
+msgid "Marker List"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:72
+msgid ""
+"[{\"coordinate\":\"41.058846,-73.539423\",\"icon\":\"\",\"title\":\"title "
+"demo 1\",\"desc\":\"desc demo 1\"},{\"coordinate\":\"40.975699,-73.717636\","
+"\"icon\":\"\",\"title\":\"title demo 2\",\"desc\":\"desc demo 2\"},"
+"{\"coordinate\":\"41.082606,-73.469718\",\"icon\":\"\",\"title\":\"title "
+"demo 3\",\"desc\":\"desc demo 3\"}]"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:76
+msgid "Info Window Max Width"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:79
+msgid "Set max width for info window"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:83
+msgid "Map Type"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:91
+msgid "Select the map type."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:95
+msgid "Style Template"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:111
+msgid "Custom Template"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:114
+msgid "Get template from //snazzymaps.com"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:124
+msgid "Zoom"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:127
+msgid "zoom level of map, default is 13"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:131
+msgid "Width"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:134
+msgid "Width of map without pixel, default is auto"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:138
+msgid "Height"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:141
+msgid "Height of map without pixel, default is 350px"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:145
+msgid "Scroll Wheel"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:150
+msgid ""
+"If false, disables scrollwheel zooming on the map. The scrollwheel is "
+"disable by default."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:154
+msgid "Pan Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:159
+msgid "Show or hide Pan control."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:163
+msgid "Zoom Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:168
+msgid "Show or hide Zoom Control."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:172
+msgid "Scale Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:177
+msgid "Show or hide Scale Control."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:181
+msgid "Map Type Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:186
+msgid "Show or hide Map Type Control."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:190
+msgid "Street View Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:195
+msgid "Show or hide Street View Control."
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:199
+msgid "Over View Map Control"
+msgstr ""
+
+#: vc_elements/ct_googlemap.php:204
+msgid "Show or hide Over View Map Control."
+msgstr ""
+
+#: vc_elements/ct_heading.php:6
+msgid "Heading Displayed"
+msgstr ""
+
+#: vc_elements/ct_heading.php:20
+msgid "Text Source"
+msgstr ""
+
+#: vc_elements/ct_heading.php:45
+msgid "Element tag"
+msgstr ""
+
+#: vc_elements/ct_heading.php:62
+msgid "Text align large"
+msgstr ""
+
+#: vc_elements/ct_heading.php:81
+msgid "Text align medium"
+msgstr ""
+
+#: vc_elements/ct_heading.php:100
+msgid "Text align small"
+msgstr ""
+
+#: vc_elements/ct_heading.php:119
+msgid "Text align mini"
+msgstr ""
+
+#: vc_elements/ct_heading.php:138
+msgid "Margin top"
+msgstr ""
+
+#: vc_elements/ct_heading.php:146
+msgid "Margin right"
+msgstr ""
+
+#: vc_elements/ct_heading.php:154
+msgid "Margin bottom"
+msgstr ""
+
+#: vc_elements/ct_heading.php:162
+msgid "Margin left"
+msgstr ""
+
+#: vc_elements/ct_heading.php:171
+msgid "Font size large"
+msgstr ""
+
+#: vc_elements/ct_heading.php:180
+msgid "Font size medium"
+msgstr ""
+
+#: vc_elements/ct_heading.php:189
+msgid "Font size small"
+msgstr ""
+
+#: vc_elements/ct_heading.php:198
+msgid "Font size mini"
+msgstr ""
+
+#: vc_elements/ct_heading.php:208
+msgid "Line height large"
+msgstr ""
+
+#: vc_elements/ct_heading.php:217
+msgid "Line height medium"
+msgstr ""
+
+#: vc_elements/ct_heading.php:226
+msgid "Line height small"
+msgstr ""
+
+#: vc_elements/ct_heading.php:235
+msgid "Line height mini"
+msgstr ""
+
+#: vc_elements/ct_heading.php:258 vc_elements/ct_heading.php:462
+#: vc_elements/ct_text_block.php:59
+msgid "Font Weight"
+msgstr ""
+
+#: vc_elements/ct_heading.php:274
+msgid "Font Style"
+msgstr ""
+
+#: vc_elements/ct_heading.php:285
+msgid "Show Divider"
+msgstr ""
+
+#: vc_elements/ct_heading.php:302
+msgid "Divider Style"
+msgstr ""
+
+#: vc_elements/ct_heading.php:334
+msgid "Custom Google Fonts"
+msgstr ""
+
+#: vc_elements/ct_heading.php:348
+msgid "Select font family."
+msgstr ""
+
+#: vc_elements/ct_heading.php:349
+msgid "Select font styling."
+msgstr ""
+
+#: vc_elements/ct_heading.php:418
+msgid "Style"
+msgstr ""
+
+#: vc_elements/ct_icon.php:6
+msgid "Icon Displayed"
+msgstr ""
+
+#: vc_elements/ct_icon.php:14 vc_elements/ct_portfolio_carousel.php:31
+#: vc_elements/ct_portfolio_grid.php:23 vc_elements/ct_pricing_grid.php:24
+#: vc_elements/ct_pricing_grid.php:119 vc_elements/ct_team_carousel.php:42
+#: vc_elements/ct_team_carousel.php:132 vc_elements/ct_team_carousel.php:179
+#: vc_elements/ct_team_carousel.php:215 vc_elements/ct_team_grid.php:23
+msgid "Enter values for team item"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:6
+msgid "Image Section"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:12 vc_elements/ct_single_image.php:66
+msgid "Image Align"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:28
+msgid "Position Top"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:30 vc_elements/ct_image_section.php:37
+#: vc_elements/ct_image_section.php:44 vc_elements/ct_image_section.php:51
+msgid "Enter: ..px, ..%"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:35
+msgid "Position Right"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:42
+msgid "Position Bottom"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:49
+msgid "Position Left"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:56
+msgid "Hide Tablet (991px > Device > 768px)"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:66
+msgid "Hide Mobile (Device < 767px)"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:77
+msgid "Parallax Mouse Move"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:86
+msgid "Parallax Speed"
+msgstr ""
+
+#: vc_elements/ct_image_section.php:99
+msgid "Parallax Move"
+msgstr ""
+
+#: vc_elements/ct_list_icon.php:6
+msgid "List Icon Displayed"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:6
+msgid "Nav Carousel Displayed"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:13
+msgid "Nav align large"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:24
+msgid "Nav align medium"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:35
+msgid "Nav align small"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:46
+msgid "Nav align mini"
+msgstr ""
+
+#: vc_elements/ct_nav_carousel.php:57
+msgid "Nav style"
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:28 vc_elements/ct_newsletter.php:33
+msgid "Newsletter Form"
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:34
+msgid "Pick default or custom forms from Newsletter Plugin."
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:41 widgets/widget-newsletter.php:57
+msgid "Email Label"
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:77
+msgid "Input Color"
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:83
+msgid "Input Background Color"
+msgstr ""
+
+#: vc_elements/ct_newsletter.php:89
+msgid "Button Background Color"
+msgstr ""
+
+#: vc_elements/ct_portfolio_carousel.php:6
+msgid "Portfolio Carousel Displayed"
+msgstr ""
+
+#: vc_elements/ct_portfolio_details.php:4
+msgid "Portfolio Details"
+msgstr ""
+
+#: vc_elements/ct_portfolio_details.php:7
+msgid "Portfolio Details Displayed"
+msgstr ""
+
+#: vc_elements/ct_portfolio_details.php:12 vc_elements/ct_pricing_grid.php:68
+#: vc_elements/ct_pricing_grid.php:170
+msgid "Content Item"
+msgstr ""
+
+#: vc_elements/ct_portfolio_details.php:18
+msgid "Label"
+msgstr ""
+
+#: vc_elements/ct_portfolio_grid.php:4
+msgid "Portfolio Grid"
+msgstr ""
+
+#: vc_elements/ct_portfolio_grid.php:7
+msgid "Portfolio Displayed"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:4
+msgid "Pricing Grid"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:7
+msgid "Pricing Displayed"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:22 vc_elements/ct_pricing_grid.php:117
+msgid "Pricing"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:43 vc_elements/ct_pricing_grid.php:145
+msgid "Price"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:49 vc_elements/ct_pricing_grid.php:151
+msgid "Currency"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:61 vc_elements/ct_pricing_grid.php:163
+msgid "Content List"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:74 vc_elements/ct_pricing_grid.php:176
+msgid "Supported"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:99
+msgid "Item Featured"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:108
+msgid "Featured Text"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:201 vc_elements/ct_service_grid.php:239
+#: vc_elements/ct_team_carousel.php:113
+msgid "Background Color From"
+msgstr ""
+
+#: vc_elements/ct_pricing_grid.php:208 vc_elements/ct_service_grid.php:246
+#: vc_elements/ct_team_carousel.php:120
+msgid "Background Color To"
+msgstr ""
+
+#: vc_elements/ct_process.php:6
+msgid "Process Displayed"
+msgstr ""
+
+#: vc_elements/ct_process.php:12
+msgid "Process Lists"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:6
+msgid "Overlay Color Displayed"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:21
+msgid "Flip"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:48
+msgid "Color 1"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:62
+msgid "Color 2"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:76 vc_elements/ct_team_carousel.php:69
+#: vc_elements/ct_team_carousel.php:159 vc_elements/ct_team_carousel.php:206
+#: vc_elements/ct_team_details.php:28 vc_elements/ct_team_grid.php:44
+#: vc_elements/ct_testimonial_carousel.php:48
+#: vc_elements/ct_testimonial_carousel.php:144
+msgid "Position"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:85
+msgid "Max Width"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:97 widgets/widget-fancybox.php:75
+msgid "Background Image"
+msgstr ""
+
+#: vc_elements/ct_row_overlay.php:100
+msgid "Select background image from media library."
+msgstr ""
+
+#: vc_elements/ct_service_grid.php:4
+msgid "Services Grid"
+msgstr ""
+
+#: vc_elements/ct_service_grid.php:7 vc_elements/ct_services_carousel.php:6
+msgid "Services Displayed"
+msgstr ""
+
+#: vc_elements/ct_service_grid.php:22 vc_elements/ct_service_grid.php:196
+#: vc_elements/ct_services_carousel.php:32
+msgid "Services Item"
+msgstr ""
+
+#: vc_elements/ct_showcase.php:6
+msgid "Showcase Displayed"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:6
+msgid "Single Image"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:28
+msgid "Source Type"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:38
+msgid "Image Height"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:41
+msgid "Enter number. Default: 300"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:55
+msgid ""
+"Enter image size (Example: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"other sizes defined by theme). Alternatively enter size in pixels (Example: "
+"200x100 (Width x Height))."
+msgstr ""
+
+#: vc_elements/ct_single_image.php:77
+msgid "Image Hover Parallax"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:87
+msgid "Image Block Revealers"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:97
+msgid "Direction"
+msgstr ""
+
+#: vc_elements/ct_single_image.php:115
+msgid "Overlay Color"
+msgstr ""
+
+#: vc_elements/ct_space.php:6
+msgid "Blank space width custom height"
+msgstr ""
+
+#: vc_elements/ct_space.php:12
+msgid "Space Large (Devices > 1200px)"
+msgstr ""
+
+#: vc_elements/ct_space.php:19
+msgid "Space Medium (1199px > Devices > 992px)"
+msgstr ""
+
+#: vc_elements/ct_space.php:26
+msgid "Space Small (991px > Devices > 768px)"
+msgstr ""
+
+#: vc_elements/ct_space.php:33
+msgid "Space Mini (Devices < 767px)"
+msgstr ""
+
+#: vc_elements/ct_team_carousel.php:6 vc_elements/ct_team_details.php:7
+#: vc_elements/ct_team_grid.php:7
+msgid "Team Displayed"
+msgstr ""
+
+#: vc_elements/ct_team_carousel.php:84 vc_elements/ct_team_details.php:34
+#: vc_elements/ct_team_grid.php:82
+msgid "Social List"
+msgstr ""
+
+#: vc_elements/ct_team_carousel.php:86 vc_elements/ct_team_details.php:36
+#: vc_elements/ct_team_grid.php:84
+msgid "Enter values for team social"
+msgstr ""
+
+#: vc_elements/ct_team_carousel.php:167
+msgid "Link Item Details"
+msgstr ""
+
+#: vc_elements/ct_team_details.php:4
+msgid "Team Details"
+msgstr ""
+
+#: vc_elements/ct_team_details.php:79
+msgid "Email"
+msgstr ""
+
+#: vc_elements/ct_team_grid.php:4
+msgid "Team Grid"
+msgstr ""
+
+#: vc_elements/ct_team_grid.php:70
+msgid "Icon Link"
+msgstr ""
+
+#: vc_elements/ct_team_grid.php:76
+msgid "Icon Box Color"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:6
+msgid "Testimonial Carousel Displayed"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:30
+#: vc_elements/ct_testimonial_carousel.php:80
+#: vc_elements/ct_testimonial_carousel.php:126
+msgid "Testimonial Item"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:62
+#: vc_elements/ct_testimonial_carousel.php:106
+#: vc_elements/ct_testimonial_carousel.php:157
+msgid "Select image from media library. Default size: 370x440"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:66
+msgid "Read More Text"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:71
+msgid "Read More Link"
+msgstr ""
+
+#: vc_elements/ct_testimonial_carousel.php:110
+#: vc_elements/ct_testimonial_carousel.php:161
+msgid "Rating"
+msgstr ""
+
+#: vc_elements/ct_text_block.php:6
+msgid "Text Displayed"
+msgstr ""
+
+#: vc_elements/ct_text_block.php:17
+msgid "Content Align"
+msgstr ""
+
+#: vc_elements/ct_text_block.php:33
+msgid "Link Color"
+msgstr ""
+
+#: vc_elements/ct_text_block.php:39
+msgid "Link Color Hover"
+msgstr ""
+
+#: vc_elements/ct_video_player.php:12
+msgid "Video Url"
+msgstr ""
+
+#: vc_elements/ct_video_player.php:19
+msgid "Video Intro"
+msgstr ""
+
+#: vc_elements/ct_video_player.php:22
+msgid "Select intro image from media library."
+msgstr ""
+
+#: vc_elements/ct_widget_title.php:6
+msgid "Title Displayed"
+msgstr ""
+
+#: vc_templates/ct_blog_grid.php:162
+msgid "More News"
+msgstr ""
+
+#: vc_templates/ct_newsletter.php:4 widgets/widget-newsletter.php:30
+msgid "Subscribe"
+msgstr ""
+
+#: vc_templates/ct_newsletter.php:5
+msgid "Your mail address"
+msgstr ""
+
+#: vc_templates/ct_showcase.php:26
+msgid "View now"
+msgstr ""
+
+#: widgets/class.widget-extends.php:57
+msgid "Use Theme Style"
+msgstr ""
+
+#: widgets/class.widget-extends.php:65
+msgid "CSS Class"
+msgstr ""
+
+#: widgets/class.widget-extends.php:76
+msgid "Hide widget title"
+msgstr ""
+
+#: widgets/widget-fancybox.php:9
+msgid "* Fancy Box"
+msgstr ""
+
+#: widgets/widget-fancybox.php:10
+msgid "Fancy Box Widget"
+msgstr ""
+
+#: widgets/widget-fancybox.php:92 widgets/widget-fancybox.php:97
+msgid "Select Image"
+msgstr ""
+
+#: widgets/widget-fancybox.php:93 widgets/widget-fancybox.php:98
+msgid "Remove Image"
+msgstr ""
+
+#: widgets/widget-fancybox.php:105
+msgid "Item Title"
+msgstr ""
+
+#: widgets/widget-fancybox.php:128
+msgid "Button Link Target"
+msgstr ""
+
+#: widgets/widget-fancybox.php:132
+msgid "Parent"
+msgstr ""
+
+#: widgets/widget-fancybox.php:133
+msgid "Top"
+msgstr ""
+
+#: widgets/widget-newsletter.php:7
+msgid "* Newsletter"
+msgstr ""
+
+#: widgets/widget-newsletter.php:8
+msgid "Newsletter Widget"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:15
+msgid "* Recent Posts"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:17
+msgid "Shows your most recent posts."
+msgstr ""
+
+#: widgets/widget-recent-posts.php:33 widgets/widget-recent-posts.php:39
+#: widgets/widget-recent-posts.php:131 widgets/widget-recent-posts.php:135
+msgid "Recent Posts"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:142 widgets/widget-social.php:179
+msgid "Title:"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:146
+msgid "Post in"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:148
+msgid "Recent"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:149
+msgid "Featured"
+msgstr ""
+
+#: widgets/widget-recent-posts.php:154
+msgid "Number of posts to show:"
+msgstr ""
+
+#: widgets/widget-social.php:7
+msgid "* Social"
+msgstr ""
+
+#: widgets/widget-social.php:8
+msgid "Social Widget"
+msgstr ""
+
+#: widgets/widget-social.php:76
+msgid "YouTube"
+msgstr ""
+
+#: widgets/widget-social.php:84
+msgid "Google+"
+msgstr ""
+
+#: widgets/widget-social.php:92
+msgid "Dribbble"
+msgstr ""
+
+#: widgets/widget-social.php:96
+msgid "Flickr"
+msgstr ""
+
+#: widgets/widget-social.php:182
+msgid "Link Facebook:"
+msgstr ""
+
+#: widgets/widget-social.php:185
+msgid "Link Rss:"
+msgstr ""
+
+#: widgets/widget-social.php:188
+msgid "Link Youtube:"
+msgstr ""
+
+#: widgets/widget-social.php:191
+msgid "Link Twitter:"
+msgstr ""
+
+#: widgets/widget-social.php:194
+msgid "Link Google:"
+msgstr ""
+
+#: widgets/widget-social.php:197
+msgid "Link Skype:"
+msgstr ""
+
+#: widgets/widget-social.php:200
+msgid "Link Dribbble:"
+msgstr ""
+
+#: widgets/widget-social.php:203
+msgid "Link Flickr:"
+msgstr ""
+
+#: widgets/widget-social.php:206
+msgid "Link Linkedin:"
+msgstr ""
+
+#: widgets/widget-social.php:209
+msgid "Link Vimeo:"
+msgstr ""
+
+#: widgets/widget-social.php:212
+msgid "Link Pinterest:"
+msgstr ""
+
+#: widgets/widget-social.php:215
+msgid "Link Instagram:"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:48
+msgid "Add To Cart"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:54
+msgid "Add To Wishlist"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:60
+msgid "Quick View"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:85
+msgid "Product Specification"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:198
+msgid "Share Now:"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:221
+msgid "No"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:275
+msgid "Remove this item"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:292
+msgid "Your cart is empty"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:293
+msgid "Browse Shop"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:302
+msgid "Subtotal"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:307
+msgid "View Cart"
+msgstr ""
+
+#: woocommerce/wc-function-hooks.php:308
+msgid "Checkout"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Seclight"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "http://demo.casethemes.net/seclight/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Seclight come with a best WordPress theme for SEO company. All the latest "
+"features are using here which help you to make unique website from others. "
+"It also helps you to attract your target clients. Seclight is retina ready & "
+"fully responsive and through this features you can display your site with a "
+"high resolution at any device like notebook, iPhone laptop etc."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Case-Themes"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://themeforest.net/user/case-themes/portfolio/portfolio"
+msgstr ""
